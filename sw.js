@@ -1,4 +1,4 @@
-const CACHE="brothers-shell-283c94275760e9db";
+const CACHE="brothers-shell-76b5fa12da1306e5";
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const response=await fetch('./pack.json',{cache:'reload'});if(!response.ok)throw Error('manifest');
  const pack=await response.clone().json();const cache=await caches.open(CACHE);

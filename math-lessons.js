@@ -1,7 +1,7 @@
-const numerals = new Intl.NumberFormat('ar-EG',{useGrouping:false});
+const numerals = new Intl.NumberFormat('en-US',{useGrouping:false});
 const ar = n => numerals.format(n);
 const storageKey = 'hamza-math-lessons-v1';
-const units = ['نَعُدُّ حَتّى ١٠','نُرَتِّبُ الْأَعْدَادَ حَتّى ٥٠','نَجْمَعُ وَنَطْرَحُ','مَسَائِلُ الْقِصَّةِ','أَنْماطُ الْأَعْدَادِ'];
+const units = ['Counting 1–10 · العدّ حتى 10','Numbers 1–50 · ترتيب الأعداد','Add & Subtract · الجمع والطرح','Story Problems · مسائل القصة','Number Patterns · أنماط الأعداد'];
 export function mathBank(){
   const count=[],order=[],calculate=[];
   const objects=['🍎','🌼','🐟','🦋','🐚','🍓','🐢','🪁','🌟','🚗'];
@@ -27,8 +27,8 @@ export function mathBank(){
   // Distinct story problems use small quantities and explicit take/give language.
   for(let a=1;a<=5;a++)for(let b=1;b<=5;b++)for(let k=0;k<2;k++){
     const [icon,noun]=things[(a*3+b*2+k)%things.length];
-    if(k===0&&a+b<=10)stories.push({prompt:'مَسْأَلَةُ الْقِصَّةِ: كَانَ مَعَهُ '+ar(a)+' مِنَ الْأَشْيَاءِ، وَأَخَذَ '+ar(b)+'. كَمْ أَصْبَحَ مَعَهُ؟',picture:ar(a)+' + '+ar(b)+' = □ · '+icon.repeat(a)+' '+icon.repeat(b),answer:a+b});
-    if(k===1&&a+b<=10)stories.push({prompt:'مَسْأَلَةُ الْقِصَّةِ: فِي الْمَجْمُوعَةِ '+ar(a+b)+' مِنْ '+noun+'، أَخَذْنَا '+ar(b)+'. كَمْ بَقِيَ؟',picture:ar(a+b)+' − '+ar(b)+' = □ · '+icon.repeat(a+b)+' '+icon.repeat(b),answer:a});
+    if(k===0&&a+b<=10)stories.push({prompt:'مَسْأَلَةُ الْقِصَّةِ: كَانَ مَعَهُ '+ar(a)+' مِنَ الْأَشْيَاءِ، وَأَخَذَ '+ar(b)+'. كَمْ أَصْبَحَ مَعَهُ؟',picture:ar(a)+' + '+ar(b)+' = ? · '+icon.repeat(a)+' '+icon.repeat(b),answer:a+b});
+    if(k===1&&a+b<=10)stories.push({prompt:'مَسْأَلَةُ الْقِصَّةِ: فِي الْمَجْمُوعَةِ '+ar(a+b)+' مِنْ '+noun+'، أَخَذْنَا '+ar(b)+'. كَمْ بَقِيَ؟',picture:ar(a+b)+' − '+ar(b)+' = ? · '+icon.repeat(a+b)+' '+icon.repeat(b),answer:a});
   }
   for(let n=1;n<=50;n++){
     if(n<=49)patterns.push({prompt:'أَكْمِلِ الْعَدَّ بِخُطْوَةٍ وَاحِدَةٍ',picture:ar(n)+' ، □',answer:n+1});
@@ -46,11 +46,17 @@ export function mathLessons(ctx){
   const put=(tag,text,parent=root)=>{const el=document.createElement(tag);el.textContent=text;parent.append(el);return el};
   const action=(label,fn,parent=root)=>{const b=put('button',label,parent);b.onclick=fn;return b};
   function menu(){
-    root.replaceChildren();put('h2','Math');
-    units.forEach((name,u)=>{let done=bank[u].filter((_,i)=>state.answers[u+':'+i]?.done).length;
-      action(name+' · '+ar(done)+' / '+ar(bank[u].length),()=>session(u,false));
-      if(bank[u].some((_,i)=>state.answers[u+':'+i]?.done&&!state.answers[u+':'+i]?.independent))action('مراجعة '+name,()=>session(u,true))
-    })
+    root.replaceChildren();put('h2','Math · 1 2 3');
+    const grid=put('div','');grid.className='math-grid';
+    units.forEach((name,u)=>{
+      let done=bank[u].filter((_,i)=>state.answers[u+':'+i]?.done).length;
+      const card=put('div','',grid);card.className='math-card';
+      put('strong',name,card);
+      const prog=put('small',ar(done)+' / '+ar(bank[u].length),card);prog.dir='ltr';
+      const row=put('div','',card);row.className='buttons';
+      action('ابدأ التمرين',()=>session(u,false),row);
+      if(bank[u].some((_,i)=>state.answers[u+':'+i]?.done&&!state.answers[u+':'+i]?.independent))action('مراجعة',()=>session(u,true),row);
+    });
   }
   function session(unit,review){
     const candidates=bank[unit].map((_,i)=>i);
@@ -63,7 +69,7 @@ export function mathLessons(ctx){
       const idx=queue[pos],q=bank[unit][idx],key=unit+':'+idx;
       put('h3',units[unit]+' · '+ar(pos+1)+' / '+ar(queue.length));put('h2',q.prompt);
       const picture=put('p',q.picture);picture.className='math-picture';picture.dir='ltr';
-      const choices=put('div','');choices.className='buttons';
+      const choices=put('div','');choices.className='buttons';choices.dir='ltr';
       const choiceset=[q.answer,q.answer===50?q.answer-2:q.answer+1,q.answer?q.answer-1:2];
       const k=(idx+unit)%3;let assisted=false,locked=false;
       const note=put('p','');note.setAttribute('aria-live','polite');

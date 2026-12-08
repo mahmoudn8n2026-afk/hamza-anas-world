@@ -1,0 +1,5032 @@
+{
+  "words": [
+    {
+      "word": "قِطَّةْ",
+      "meaning": "cat",
+      "emoji": "🐈",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16110295,
+        "length": 11232,
+        "sourceKey": "ar/قِطَّة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "كَلْبْ",
+      "meaning": "dog",
+      "emoji": "🐕",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16076599,
+        "length": 11232,
+        "sourceKey": "ar/كَلْب"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "أَرْنَبْ",
+      "meaning": "rabbit",
+      "emoji": "🐇",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16099063,
+        "length": 11232,
+        "sourceKey": "ar/أَرْنَب"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "ثَعْلَبْ",
+      "meaning": "fox",
+      "emoji": "🦊",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16132759,
+        "length": 11232,
+        "sourceKey": "ar/ثَعْلَب"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "دُبّ",
+      "meaning": "bear",
+      "emoji": "🐻",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": false,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16087831,
+        "length": 11232,
+        "sourceKey": "ar/دُبّ"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "أَسَدْ",
+      "meaning": "lion",
+      "emoji": "🦁",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16121527,
+        "length": 11232,
+        "sourceKey": "ar/أَسَد"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "نَمِرْ",
+      "meaning": "tiger",
+      "emoji": "🐅",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16267543,
+        "length": 11232,
+        "sourceKey": "ar/نَمِر"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "بَقَرَةْ",
+      "meaning": "cow",
+      "emoji": "🐄",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16143991,
+        "length": 11232,
+        "sourceKey": "ar/بَقَرَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "جَمَلْ",
+      "meaning": "camel",
+      "emoji": "🐪",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16166455,
+        "length": 11232,
+        "sourceKey": "ar/جَمَل"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "قِرْدْ",
+      "meaning": "monkey",
+      "emoji": "🐒",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16188919,
+        "length": 11232,
+        "sourceKey": "ar/قِرْد"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "خُفّاشْ",
+      "meaning": "bat",
+      "emoji": "🦇",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16346167,
+        "length": 11232,
+        "sourceKey": "ar/خُفّاش"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "فَأْرْ",
+      "meaning": "mouse",
+      "emoji": "🐁",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16222615,
+        "length": 11232,
+        "sourceKey": "ar/فَأْر"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "قُنْفُذْ",
+      "meaning": "hedgehog",
+      "emoji": "🦔",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16233847,
+        "length": 11232,
+        "sourceKey": "ar/قُنْفُذ"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "قِرْشْ",
+      "meaning": "shark",
+      "emoji": "🦈",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16481095,
+        "length": 11232,
+        "sourceKey": "ar/قِرْش"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "سَمَكَةْ",
+      "meaning": "fish",
+      "emoji": "🐟",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16278775,
+        "length": 11232,
+        "sourceKey": "ar/سَمَكَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "رُوبِيانْ",
+      "meaning": "shrimp",
+      "emoji": "🦐",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "ُ",
+          "ِ"
+        ],
+        "has_madd": true,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16301239,
+        "length": 11232,
+        "sourceKey": "ar/رُوبِيان"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "صَدَفَةْ",
+      "meaning": "shell",
+      "emoji": "🐚",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16312471,
+        "length": 11232,
+        "sourceKey": "ar/صَدَفَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "بَطَّةْ",
+      "meaning": "duck",
+      "emoji": "🦆",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16368775,
+        "length": 11232,
+        "sourceKey": "ar/بَطَّة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "عُشّ",
+      "meaning": "nest",
+      "emoji": "🪺",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": false,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16458631,
+        "length": 11232,
+        "sourceKey": "ar/عُشّ"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "نَحْلَةْ",
+      "meaning": "bee",
+      "emoji": "🐝",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16436167,
+        "length": 11232,
+        "sourceKey": "ar/نَحْلَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "نَمْلَةْ",
+      "meaning": "ant",
+      "emoji": "🐜",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16447399,
+        "length": 11232,
+        "sourceKey": "ar/نَمْلَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "ضِفْدَعْ",
+      "meaning": "frog",
+      "emoji": "🐸",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16526023,
+        "length": 11232,
+        "sourceKey": "ar/ضِفْدَع"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "تُفّاحَةْ",
+      "meaning": "apple",
+      "emoji": "🍎",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "ُ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16571527,
+        "length": 11232,
+        "sourceKey": "ar/تُفّاحَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مَوْزَةْ",
+      "meaning": "banana",
+      "emoji": "🍌",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16605223,
+        "length": 11232,
+        "sourceKey": "ar/مَوْزَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "خَوْخَةْ",
+      "meaning": "peach",
+      "emoji": "🍑",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16627687,
+        "length": 11232,
+        "sourceKey": "ar/خَوْخَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "كَرَزْ",
+      "meaning": "cherry",
+      "emoji": "🍒",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16672615,
+        "length": 11232,
+        "sourceKey": "ar/كَرَز"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "عِنَبْ",
+      "meaning": "grapes",
+      "emoji": "🍇",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16582759,
+        "length": 11232,
+        "sourceKey": "ar/عِنَب"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "شَمّامْ",
+      "meaning": "melon",
+      "emoji": "🍈",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16593991,
+        "length": 11232,
+        "sourceKey": "ar/شَمّام"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "بِطّيخْ",
+      "meaning": "watermelon",
+      "emoji": "🍉",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16616455,
+        "length": 11232,
+        "sourceKey": "ar/بِطّيخ"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "جَزَرَةْ",
+      "meaning": "carrot",
+      "emoji": "🥕",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16774567,
+        "length": 11232,
+        "sourceKey": "ar/جَزَرَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "ذُرَةْ",
+      "meaning": "corn",
+      "emoji": "🌽",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "ُ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16785799,
+        "length": 11232,
+        "sourceKey": "ar/ذُرَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "فُلْفُلْ",
+      "meaning": "pepper",
+      "emoji": "🫑",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16943479,
+        "length": 11232,
+        "sourceKey": "ar/فُلْفُل"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "خِيارَةْ",
+      "meaning": "cucumber",
+      "emoji": "🥒",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": true,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16819495,
+        "length": 11232,
+        "sourceKey": "ar/خِيارَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "خَسّ",
+      "meaning": "lettuce",
+      "emoji": "🥬",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": false,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16797031,
+        "length": 11232,
+        "sourceKey": "ar/خَسّ"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "بَصَلَةْ",
+      "meaning": "onion",
+      "emoji": "🧅",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16853191,
+        "length": 11232,
+        "sourceKey": "ar/بَصَلَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "خُبْزْ",
+      "meaning": "bread",
+      "emoji": "🍞",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16841959,
+        "length": 11232,
+        "sourceKey": "ar/خُبْز"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "جُبْنْ",
+      "meaning": "cheese",
+      "emoji": "🧀",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16977175,
+        "length": 11232,
+        "sourceKey": "ar/جُبْن"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "بَيْضَةْ",
+      "meaning": "egg",
+      "emoji": "🥚",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16876087,
+        "length": 11232,
+        "sourceKey": "ar/بَيْضَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "زُبْدَةْ",
+      "meaning": "butter",
+      "emoji": "🧈",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "ُ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17022103,
+        "length": 11232,
+        "sourceKey": "ar/زُبْدَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "عَسَلْ",
+      "meaning": "honey",
+      "emoji": "🍯",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16898551,
+        "length": 11232,
+        "sourceKey": "ar/عَسَل"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مِلْحْ",
+      "meaning": "salt",
+      "emoji": "🧂",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16921015,
+        "length": 11232,
+        "sourceKey": "ar/مِلْح"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "أَرُزّ",
+      "meaning": "rice",
+      "emoji": "🍚",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": false,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16932247,
+        "length": 11232,
+        "sourceKey": "ar/أَرُزّ"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "كَعْكَةْ",
+      "meaning": "cake",
+      "emoji": "🎂",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16988407,
+        "length": 11232,
+        "sourceKey": "ar/كَعْكَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "قَمْحْ",
+      "meaning": "wheat",
+      "emoji": "🌾",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17044567,
+        "length": 11232,
+        "sourceKey": "ar/قَمْح"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "شَمْسْ",
+      "meaning": "sun",
+      "emoji": "☀️",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 16999639,
+        "length": 11232,
+        "sourceKey": "ar/شَمْس"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "قَمَرْ",
+      "meaning": "moon",
+      "emoji": "🌙",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17010871,
+        "length": 11232,
+        "sourceKey": "ar/قَمَر"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "نَجْمَةْ",
+      "meaning": "star",
+      "emoji": "⭐",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17111959,
+        "length": 11232,
+        "sourceKey": "ar/نَجْمَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "كَوْكَبْ",
+      "meaning": "planet",
+      "emoji": "🪐",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17033335,
+        "length": 11232,
+        "sourceKey": "ar/كَوْكَب"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مَطَرْ",
+      "meaning": "rain",
+      "emoji": "🌧️",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17055799,
+        "length": 11232,
+        "sourceKey": "ar/مَطَر"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "ثَلْجْ",
+      "meaning": "snow",
+      "emoji": "❄️",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17078263,
+        "length": 11232,
+        "sourceKey": "ar/ثَلْج"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "رِيحْ",
+      "meaning": "wind",
+      "emoji": "🌬️",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "ِ"
+        ],
+        "has_madd": true,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17067031,
+        "length": 11232,
+        "sourceKey": "ar/رِيح"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "بَرْقْ",
+      "meaning": "lightning",
+      "emoji": "⚡",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17089495,
+        "length": 11232,
+        "sourceKey": "ar/بَرْق"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "قَوْسُقُزَحْ",
+      "meaning": "rainbow",
+      "emoji": "🌈",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8840167,
+        "length": 11520,
+        "sourceKey": "ar/قَوْسُ قُزَح"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مَوْجَةْ",
+      "meaning": "wave",
+      "emoji": "🌊",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17617399,
+        "length": 11232,
+        "sourceKey": "ar/مَوْجَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "صَخْرَةْ",
+      "meaning": "rock",
+      "emoji": "🪨",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17145655,
+        "length": 11232,
+        "sourceKey": "ar/صَخْرَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "جَبَلْ",
+      "meaning": "mountain",
+      "emoji": "⛰️",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17156887,
+        "length": 11232,
+        "sourceKey": "ar/جَبَل"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "خَيْمَةْ",
+      "meaning": "tent",
+      "emoji": "⛺",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17201815,
+        "length": 11232,
+        "sourceKey": "ar/خَيْمَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "شَجَرَةْ",
+      "meaning": "tree",
+      "emoji": "🌳",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17213047,
+        "length": 11232,
+        "sourceKey": "ar/شَجَرَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "نَخْلَةْ",
+      "meaning": "palm",
+      "emoji": "🌴",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17224279,
+        "length": 11232,
+        "sourceKey": "ar/نَخْلَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "صَبّارْ",
+      "meaning": "cactus",
+      "emoji": "🌵",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17347831,
+        "length": 11232,
+        "sourceKey": "ar/صَبّار"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "شَتْلَةْ",
+      "meaning": "seedling",
+      "emoji": "🌱",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17246743,
+        "length": 11232,
+        "sourceKey": "ar/شَتْلَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "وَرَقَةُشَجَرْ",
+      "meaning": "leaf",
+      "emoji": "🍃",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8863927,
+        "length": 12816,
+        "sourceKey": "ar/وَرَقَةُ شَجَر"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "جِذْعْ",
+      "meaning": "log",
+      "emoji": "🪵",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17235511,
+        "length": 11232,
+        "sourceKey": "ar/جِذْع"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "زَهْرَةْ",
+      "meaning": "flower",
+      "emoji": "🌸",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17269207,
+        "length": 11232,
+        "sourceKey": "ar/زَهْرَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "وَرْدَةْ",
+      "meaning": "rose",
+      "emoji": "🌹",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17257975,
+        "length": 11232,
+        "sourceKey": "ar/وَرْدَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "كُرْسِيّ",
+      "meaning": "chair",
+      "emoji": "🪑",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "ُ",
+          "ِ"
+        ],
+        "has_madd": true,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17314135,
+        "length": 11232,
+        "sourceKey": "ar/كُرْسِيّ"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مُشْطْ",
+      "meaning": "comb",
+      "emoji": "🪮",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17381527,
+        "length": 11232,
+        "sourceKey": "ar/مُشْط"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مِكْنَسَةْ",
+      "meaning": "broom",
+      "emoji": "🧹",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17403991,
+        "length": 11232,
+        "sourceKey": "ar/مِكْنَسَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "سَلَّةْ",
+      "meaning": "basket",
+      "emoji": "🧺",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17415223,
+        "length": 11232,
+        "sourceKey": "ar/سَلَّة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "دَلْو",
+      "meaning": "bucket",
+      "emoji": "🪣",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17392759,
+        "length": 11232,
+        "sourceKey": "ar/دَلْو"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "قُفْلْ",
+      "meaning": "lock",
+      "emoji": "🔒",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17437687,
+        "length": 11232,
+        "sourceKey": "ar/قُفْل"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "دَفْتَرْ",
+      "meaning": "notebook",
+      "emoji": "📓",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17516311,
+        "length": 11232,
+        "sourceKey": "ar/دَفْتَر"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "وَرَقَةْ",
+      "meaning": "paper",
+      "emoji": "📄",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17482615,
+        "length": 11232,
+        "sourceKey": "ar/وَرَقَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "قَلَمُحِبْرْ",
+      "meaning": "pen",
+      "emoji": "🖊️",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ُ",
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8903239,
+        "length": 11664,
+        "sourceKey": "ar/قَلَمُ حِبْر"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "قَلَمُتَلْوينْ",
+      "meaning": "crayon",
+      "emoji": "🖍️",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8914903,
+        "length": 12672,
+        "sourceKey": "ar/قَلَمُ تَلْوين"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مِسْطَرَةْ",
+      "meaning": "ruler",
+      "emoji": "📏",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17527543,
+        "length": 11232,
+        "sourceKey": "ar/مِسْطَرَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مِقَصّ",
+      "meaning": "scissors",
+      "emoji": "✂️",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": false,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17493847,
+        "length": 11232,
+        "sourceKey": "ar/مِقَصّ"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "دَبّوسْ",
+      "meaning": "pin",
+      "emoji": "📌",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17628631,
+        "length": 11376,
+        "sourceKey": "ar/دَبّوس"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "خَيْطْ",
+      "meaning": "thread",
+      "emoji": "🧵",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17550007,
+        "length": 11232,
+        "sourceKey": "ar/خَيْط"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "هَدِيَّةْ",
+      "meaning": "gift",
+      "emoji": "🎁",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ِ"
+        ],
+        "has_madd": true,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17561239,
+        "length": 11232,
+        "sourceKey": "ar/هَدِيَّة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "جَرَسْ",
+      "meaning": "bell",
+      "emoji": "🔔",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17583703,
+        "length": 11232,
+        "sourceKey": "ar/جَرَس"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مِظَلَّةْ",
+      "meaning": "umbrella",
+      "emoji": "☂️",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17606167,
+        "length": 11232,
+        "sourceKey": "ar/مِظَلَّة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "طَبَقْ",
+      "meaning": "plate",
+      "emoji": "🍽️",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17684935,
+        "length": 11232,
+        "sourceKey": "ar/طَبَق"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "شَوْكَةْ",
+      "meaning": "fork",
+      "emoji": "🍴",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17640007,
+        "length": 11232,
+        "sourceKey": "ar/شَوْكَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مِلْعَقَةْ",
+      "meaning": "spoon",
+      "emoji": "🥄",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17673703,
+        "length": 11232,
+        "sourceKey": "ar/مِلْعَقَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "قِدْرْ",
+      "meaning": "pot",
+      "emoji": "🍲",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17651239,
+        "length": 11232,
+        "sourceKey": "ar/قِدْر"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "سَيّارَةْ",
+      "meaning": "car",
+      "emoji": "🚗",
+      "category": "travel",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17707399,
+        "length": 11232,
+        "sourceKey": "ar/سَيّارَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "سَيّارَةُأُجْرَةْ",
+      "meaning": "taxi",
+      "emoji": "🚕",
+      "category": "travel",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8927575,
+        "length": 12672,
+        "sourceKey": "ar/سَيّارَةُ أُجْرَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "جَرّارْ",
+      "meaning": "tractor",
+      "emoji": "🚜",
+      "category": "travel",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17729863,
+        "length": 11232,
+        "sourceKey": "ar/جَرّار"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "دَرّاجَةْ",
+      "meaning": "bicycle",
+      "emoji": "🚲",
+      "category": "travel",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17797255,
+        "length": 11232,
+        "sourceKey": "ar/دَرّاجَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مِرْوَحِيَّةْ",
+      "meaning": "helicopter",
+      "emoji": "🚁",
+      "category": "travel",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": true,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17819719,
+        "length": 11232,
+        "sourceKey": "ar/مِرْوَحِيَّة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "عَجَلَةْ",
+      "meaning": "wheel",
+      "emoji": "🛞",
+      "category": "travel",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17875879,
+        "length": 11232,
+        "sourceKey": "ar/عَجَلَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مَدْرَسَةْ",
+      "meaning": "school",
+      "emoji": "🏫",
+      "category": "travel",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17864647,
+        "length": 11232,
+        "sourceKey": "ar/مَدْرَسَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "قَلْعَةْ",
+      "meaning": "castle",
+      "emoji": "🏰",
+      "category": "travel",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17932039,
+        "length": 11232,
+        "sourceKey": "ar/قَلْعَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مَسْجِدْ",
+      "meaning": "mosque",
+      "emoji": "🕌",
+      "category": "travel",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17887111,
+        "length": 11232,
+        "sourceKey": "ar/مَسْجِد"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "جِسْرْ",
+      "meaning": "bridge",
+      "emoji": "🌉",
+      "category": "travel",
+      "features": {
+        "harakat_present": [
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17909575,
+        "length": 11232,
+        "sourceKey": "ar/جِسْر"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "عَيْنْ",
+      "meaning": "eye",
+      "emoji": "👁️",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 7757143,
+        "length": 11232,
+        "sourceKey": "ar/عَيْن"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "أُذُنْ",
+      "meaning": "ear",
+      "emoji": "👂",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17920807,
+        "length": 11232,
+        "sourceKey": "ar/أُذُن"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "أَنْفْ",
+      "meaning": "nose",
+      "emoji": "👃",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17943271,
+        "length": 11232,
+        "sourceKey": "ar/أَنْف"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "فَمْ",
+      "meaning": "mouth",
+      "emoji": "👄",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17954503,
+        "length": 11232,
+        "sourceKey": "ar/فَم"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "سِنّ",
+      "meaning": "tooth",
+      "emoji": "🦷",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": false,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17988199,
+        "length": 11232,
+        "sourceKey": "ar/سِنّ"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "يَدْ",
+      "meaning": "hand",
+      "emoji": "✋",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17965735,
+        "length": 11232,
+        "sourceKey": "ar/يَد"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "قَدَمْ",
+      "meaning": "foot",
+      "emoji": "🦶",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 17999431,
+        "length": 11232,
+        "sourceKey": "ar/قَدَم"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "إِصْبَعْ",
+      "meaning": "finger",
+      "emoji": "☝️",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 18078199,
+        "length": 11232,
+        "sourceKey": "ar/إِصْبَع"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "قُبَّعَةْ",
+      "meaning": "hat",
+      "emoji": "👒",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "ُ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 18010663,
+        "length": 11232,
+        "sourceKey": "ar/قُبَّعَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مِعْطَفْ",
+      "meaning": "coat",
+      "emoji": "🧥",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 18044359,
+        "length": 11232,
+        "sourceKey": "ar/مِعْطَف"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "جَوارِبْ",
+      "meaning": "socks",
+      "emoji": "🧦",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 18066823,
+        "length": 11376,
+        "sourceKey": "ar/جَوارِب"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "كُرَةْ",
+      "meaning": "ball",
+      "emoji": "⚽",
+      "category": "play",
+      "features": {
+        "harakat_present": [
+          "ُ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 18134359,
+        "length": 11232,
+        "sourceKey": "ar/كُرَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "أُحْجِيَةْ",
+      "meaning": "puzzle",
+      "emoji": "🧩",
+      "category": "play",
+      "features": {
+        "harakat_present": [
+          "ُ",
+          "ِ",
+          "َ"
+        ],
+        "has_madd": true,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 18156823,
+        "length": 11232,
+        "sourceKey": "ar/أُحْجِيَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "طَبْلْ",
+      "meaning": "drum",
+      "emoji": "🥁",
+      "category": "play",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 18168055,
+        "length": 11232,
+        "sourceKey": "ar/طَبْل"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "عَلَمْ",
+      "meaning": "flag",
+      "emoji": "🚩",
+      "category": "play",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 18235735,
+        "length": 11232,
+        "sourceKey": "ar/عَلَم"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "شَبَكَةْ",
+      "meaning": "net",
+      "emoji": "🥅",
+      "category": "play",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 18258199,
+        "length": 11232,
+        "sourceKey": "ar/شَبَكَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "هَدَفْ",
+      "meaning": "target",
+      "emoji": "🎯",
+      "category": "play",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 18269431,
+        "length": 11232,
+        "sourceKey": "ar/هَدَف"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مِطْرَقَةْ",
+      "meaning": "hammer",
+      "emoji": "🔨",
+      "category": "play",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 18280663,
+        "length": 11232,
+        "sourceKey": "ar/مِطْرَقَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "سُلَّمْ",
+      "meaning": "ladder",
+      "emoji": "🪜",
+      "category": "play",
+      "features": {
+        "harakat_present": [
+          "ُ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 18325591,
+        "length": 11232,
+        "sourceKey": "ar/سُلَّم"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "تُرْسْ",
+      "meaning": "gear",
+      "emoji": "⚙️",
+      "category": "play",
+      "features": {
+        "harakat_present": [
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 18415447,
+        "length": 11232,
+        "sourceKey": "ar/تُرْس"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "سِلْسِلَةْ",
+      "meaning": "chain",
+      "emoji": "⛓️",
+      "category": "play",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 18303127,
+        "length": 11232,
+        "sourceKey": "ar/سِلْسِلَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "حَبْلْ",
+      "meaning": "rope",
+      "emoji": "🪢",
+      "category": "play",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 18336823,
+        "length": 11232,
+        "sourceKey": "ar/حَبْل"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مِجْهَرْ",
+      "meaning": "microscope",
+      "emoji": "🔬",
+      "category": "play",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 18381751,
+        "length": 11232,
+        "sourceKey": "ar/مِجْهَر"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "ذِئْبْ",
+      "meaning": "wolf",
+      "emoji": "🐺",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 19815703,
+        "length": 11232,
+        "sourceKey": "ar/ذِئْب"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "نَمِرٌمُرَقَّطْ",
+      "meaning": "leopard",
+      "emoji": "🐆",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ِ",
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": true,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 13995223,
+        "length": 12528,
+        "sourceKey": "ar/نَمِرٌ مُرَقَّط"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "ثَوْرْ",
+      "meaning": "ox",
+      "emoji": "🐂",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 19826935,
+        "length": 11232,
+        "sourceKey": "ar/ثَوْر"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "كَبْشْ",
+      "meaning": "ram",
+      "emoji": "🐏",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 19838167,
+        "length": 11232,
+        "sourceKey": "ar/كَبْش"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "كَنْغَرْ",
+      "meaning": "kangaroo",
+      "emoji": "🦘",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 19871863,
+        "length": 11232,
+        "sourceKey": "ar/كَنْغَر"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "غُرَيْرْ",
+      "meaning": "badger",
+      "emoji": "🦡",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "ُ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 19916791,
+        "length": 11232,
+        "sourceKey": "ar/غُرَيْر"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "قُنْدُسْ",
+      "meaning": "beaver",
+      "emoji": "🦫",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 19928023,
+        "length": 11232,
+        "sourceKey": "ar/قُنْدُس"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "أَيِّلْ",
+      "meaning": "deer",
+      "emoji": "🦌",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20006647,
+        "length": 11232,
+        "sourceKey": "ar/أَيِّل"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مُوظْ",
+      "meaning": "moose",
+      "emoji": "🫎",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "ُ"
+        ],
+        "has_madd": true,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20051575,
+        "length": 11232,
+        "sourceKey": "ar/مُوظ"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "فُقْمَةْ",
+      "meaning": "seal",
+      "emoji": "🦭",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "ُ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20096503,
+        "length": 11232,
+        "sourceKey": "ar/فُقْمَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "حَبّارْ",
+      "meaning": "squid",
+      "emoji": "🦑",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20040343,
+        "length": 11232,
+        "sourceKey": "ar/حَبّار"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "كَرْكَنْدْ",
+      "meaning": "lobster",
+      "emoji": "🦞",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20085271,
+        "length": 11232,
+        "sourceKey": "ar/كَرْكَنْد"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "إِوَزَّةْ",
+      "meaning": "goose",
+      "emoji": "🪿",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20062807,
+        "length": 11232,
+        "sourceKey": "ar/إِوَزَّة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "بَجَعَةْ",
+      "meaning": "swan",
+      "emoji": "🦢",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20107735,
+        "length": 11232,
+        "sourceKey": "ar/بَجَعَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "عَقْرَبْ",
+      "meaning": "scorpion",
+      "emoji": "🦂",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20197879,
+        "length": 11232,
+        "sourceKey": "ar/عَقْرَب"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "سِحْلِيَّةْ",
+      "meaning": "lizard",
+      "emoji": "🦎",
+      "category": "animals",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": true,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20220487,
+        "length": 11232,
+        "sourceKey": "ar/سِحْلِيَّة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "فِطْرْ",
+      "meaning": "mushroom",
+      "emoji": "🍄",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20254327,
+        "length": 11232,
+        "sourceKey": "ar/فِطْر"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "وافِلْ",
+      "meaning": "waffle",
+      "emoji": "🧇",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20310487,
+        "length": 11232,
+        "sourceKey": "ar/وافِل"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "لَحْمْ",
+      "meaning": "meat",
+      "emoji": "🥩",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20344759,
+        "length": 11232,
+        "sourceKey": "ar/لَحْم"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "سَلَطَةْ",
+      "meaning": "salad",
+      "emoji": "🥗",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20355991,
+        "length": 11232,
+        "sourceKey": "ar/سَلَطَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "قَهْوَةْ",
+      "meaning": "coffee",
+      "emoji": "☕",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20446999,
+        "length": 11232,
+        "sourceKey": "ar/قَهْوَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "سَلَطَةُفَواكِهْ",
+      "meaning": "fruit salad",
+      "emoji": "🍓🍎🍌",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ُ",
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 14101351,
+        "length": 13968,
+        "sourceKey": "ar/سَلَطَةُ فَواكِه"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "بَيْضَةٌمَقْلِيَّةْ",
+      "meaning": "fried egg",
+      "emoji": "🍳",
+      "category": "food",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ِ"
+        ],
+        "has_madd": true,
+        "has_sukoon": true,
+        "has_tanween": true,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 14188903,
+        "length": 13392,
+        "sourceKey": "ar/بَيْضَةٌ مَقْلِيَّة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مُذَنَّبْ",
+      "meaning": "comet",
+      "emoji": "☄️",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "ُ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20469463,
+        "length": 11232,
+        "sourceKey": "ar/مُذَنَّب"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مُخَيَّمْ",
+      "meaning": "camp",
+      "emoji": "🏕️",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "ُ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20605399,
+        "length": 11232,
+        "sourceKey": "ar/مُخَيَّم"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "عُشْبَةْ",
+      "meaning": "herb",
+      "emoji": "🌿",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "ُ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20582647,
+        "length": 11232,
+        "sourceKey": "ar/عُشْبَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "لَيْلْ",
+      "meaning": "night",
+      "emoji": "🌃",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20616631,
+        "length": 11232,
+        "sourceKey": "ar/لَيْل"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "بَدْرْ",
+      "meaning": "full moon",
+      "emoji": "🌕",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20627863,
+        "length": 11232,
+        "sourceKey": "ar/بَدْر"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مَجَرَّةْ",
+      "meaning": "galaxy",
+      "emoji": "🌌",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20695255,
+        "length": 11232,
+        "sourceKey": "ar/مَجَرَّة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "زَهْرَةٌوَرْدِيَّةْ",
+      "meaning": "pink flower",
+      "emoji": "🌸",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ِ"
+        ],
+        "has_madd": true,
+        "has_sukoon": true,
+        "has_tanween": true,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 14349463,
+        "length": 13680,
+        "sourceKey": "ar/زَهْرَةٌ وَرْدِيَّة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "رَجُلُثَلْجْ",
+      "meaning": "snowman",
+      "emoji": "☃️",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 14258167,
+        "length": 12096,
+        "sourceKey": "ar/رَجُلُ ثَلْج"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "شَلّالْ",
+      "meaning": "waterfall",
+      "emoji": "🏞️",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20740183,
+        "length": 11232,
+        "sourceKey": "ar/شَلّال"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "بَيْتْ",
+      "meaning": "home",
+      "emoji": "🏠",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20650327,
+        "length": 11232,
+        "sourceKey": "ar/بَيْت"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "دُشّ",
+      "meaning": "shower",
+      "emoji": "🚿",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": false,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20684023,
+        "length": 11232,
+        "sourceKey": "ar/دُشّ"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "إِسْفَنْجَةْ",
+      "meaning": "sponge",
+      "emoji": "🧽",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20718295,
+        "length": 11232,
+        "sourceKey": "ar/إِسْفَنْجَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "لَوْحَةُأَلْوانْ",
+      "meaning": "palette",
+      "emoji": "🎨",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 14322679,
+        "length": 13536,
+        "sourceKey": "ar/لَوْحَةُ أَلْوان"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مِشْبَكُوَرَقْ",
+      "meaning": "paperclip",
+      "emoji": "📎",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ",
+          "ُ"
+        ],
+        "has_madd": true,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 14310439,
+        "length": 12240,
+        "sourceKey": "ar/مِشْبَكُ وَرَق"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "تَقْويمْ",
+      "meaning": "calendar",
+      "emoji": "📅",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20785975,
+        "length": 11232,
+        "sourceKey": "ar/تَقْويم"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "كُرَةٌأَرْضِيَّةْ",
+      "meaning": "globe",
+      "emoji": "🌐",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "ُ",
+          "َ",
+          "ِ"
+        ],
+        "has_madd": true,
+        "has_sukoon": true,
+        "has_tanween": true,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 14377687,
+        "length": 12384,
+        "sourceKey": "ar/كُرَةٌ أَرْضِيَّة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مُجَلَّدْ",
+      "meaning": "folder",
+      "emoji": "📁",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "ُ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20842135,
+        "length": 11232,
+        "sourceKey": "ar/مُجَلَّد"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "إِبْرَةْ",
+      "meaning": "needle",
+      "emoji": "🪡",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20808439,
+        "length": 11232,
+        "sourceKey": "ar/إِبْرَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "بَطّارِيَّةْ",
+      "meaning": "battery",
+      "emoji": "🔋",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ِ"
+        ],
+        "has_madd": true,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20797207,
+        "length": 11232,
+        "sourceKey": "ar/بَطّارِيَّة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "شَمْعَةْ",
+      "meaning": "candle",
+      "emoji": "🕯️",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20819671,
+        "length": 11232,
+        "sourceKey": "ar/شَمْعَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مِذْياعْ",
+      "meaning": "radio",
+      "emoji": "📻",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20830903,
+        "length": 11232,
+        "sourceKey": "ar/مِذْياع"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "نَظّارَةْ",
+      "meaning": "glasses",
+      "emoji": "👓",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20898295,
+        "length": 11232,
+        "sourceKey": "ar/نَظّارَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "سِكّينْ",
+      "meaning": "knife",
+      "emoji": "🔪",
+      "category": "home",
+      "features": {
+        "harakat_present": [
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20909527,
+        "length": 11232,
+        "sourceKey": "ar/سِكّين"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "زَوْرَقْ",
+      "meaning": "canoe",
+      "emoji": "🛶",
+      "category": "travel",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 20978503,
+        "length": 11232,
+        "sourceKey": "ar/زَوْرَق"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "زَلّاجَةْ",
+      "meaning": "sled",
+      "emoji": "🛷",
+      "category": "travel",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21012199,
+        "length": 11232,
+        "sourceKey": "ar/زَلّاجَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "لَوْحُتَزَلُّجْ",
+      "meaning": "skateboard",
+      "emoji": "🛹",
+      "category": "travel",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 14553799,
+        "length": 13248,
+        "sourceKey": "ar/لَوْحُ تَزَلُّج"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مَلْعَبْ",
+      "meaning": "stadium",
+      "emoji": "🏟️",
+      "category": "travel",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21023431,
+        "length": 11232,
+        "sourceKey": "ar/مَلْعَب"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مَصْنَعْ",
+      "meaning": "factory",
+      "emoji": "🏭",
+      "category": "travel",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21045895,
+        "length": 11232,
+        "sourceKey": "ar/مَصْنَع"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مَتْجَرْ",
+      "meaning": "shop",
+      "emoji": "🏪",
+      "category": "travel",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21090823,
+        "length": 11232,
+        "sourceKey": "ar/مَتْجَر"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "فُنْدُقْ",
+      "meaning": "hotel",
+      "emoji": "🏨",
+      "category": "travel",
+      "features": {
+        "harakat_present": [
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21057127,
+        "length": 11232,
+        "sourceKey": "ar/فُنْدُق"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مَحَطَّةْ",
+      "meaning": "station",
+      "emoji": "🚉",
+      "category": "travel",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21102055,
+        "length": 11232,
+        "sourceKey": "ar/مَحَطَّة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "تَذْكِرَةْ",
+      "meaning": "ticket",
+      "emoji": "🎫",
+      "category": "travel",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21068359,
+        "length": 11232,
+        "sourceKey": "ar/تَذْكِرَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "عُيونْ",
+      "meaning": "eyes",
+      "emoji": "👀",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21079591,
+        "length": 11232,
+        "sourceKey": "ar/عُيون"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "قَلْبْ",
+      "meaning": "heart",
+      "emoji": "🫀",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21124519,
+        "length": 11232,
+        "sourceKey": "ar/قَلْب"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "عَظْمَةْ",
+      "meaning": "bone",
+      "emoji": "🦴",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21180679,
+        "length": 11232,
+        "sourceKey": "ar/عَظْمَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "صَبِيّ",
+      "meaning": "boy",
+      "emoji": "👦",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ِ"
+        ],
+        "has_madd": true,
+        "has_sukoon": false,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21158215,
+        "length": 11232,
+        "sourceKey": "ar/صَبِيّ"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "بِنْتْ",
+      "meaning": "girl",
+      "emoji": "👧",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21169447,
+        "length": 11232,
+        "sourceKey": "ar/بِنْت"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "أُمّ",
+      "meaning": "mother",
+      "emoji": "👩",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": false,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21191911,
+        "length": 11232,
+        "sourceKey": "ar/أُمّ"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "أَبْ",
+      "meaning": "father",
+      "emoji": "👨",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21203143,
+        "length": 11232,
+        "sourceKey": "ar/أَب"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "جَدَّةْ",
+      "meaning": "grandmother",
+      "emoji": "👵",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21225895,
+        "length": 11232,
+        "sourceKey": "ar/جَدَّة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "جَدّ",
+      "meaning": "grandfather",
+      "emoji": "👴",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": false,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21237127,
+        "length": 11232,
+        "sourceKey": "ar/جَدّ"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "قَلَنْسُوَةْ",
+      "meaning": "cap",
+      "emoji": "🧢",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ُ"
+        ],
+        "has_madd": true,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21248359,
+        "length": 11232,
+        "sourceKey": "ar/قَلَنْسُوَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "جَزْمَةْ",
+      "meaning": "boot",
+      "emoji": "🥾",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21259591,
+        "length": 11232,
+        "sourceKey": "ar/جَزْمَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "صَنْدَلْ",
+      "meaning": "sandal",
+      "emoji": "👡",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21407911,
+        "length": 11232,
+        "sourceKey": "ar/صَنْدَل"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "شِبْشِبْ",
+      "meaning": "slipper",
+      "emoji": "🩴",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21282055,
+        "length": 11232,
+        "sourceKey": "ar/شِبْشِب"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "صُدْرِيَّةْ",
+      "meaning": "vest",
+      "emoji": "🦺",
+      "category": "body",
+      "features": {
+        "harakat_present": [
+          "ُ",
+          "ِ",
+          "َ"
+        ],
+        "has_madd": true,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21441607,
+        "length": 11232,
+        "sourceKey": "ar/صُدْرِيَّة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "يويو",
+      "meaning": "yo-yo",
+      "emoji": "🪀",
+      "category": "play",
+      "features": {
+        "harakat_present": [],
+        "has_madd": false,
+        "has_sukoon": false,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21270823,
+        "length": 11232,
+        "sourceKey": "ar/يويو"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "حَجَرُنَرْدْ",
+      "meaning": "dice",
+      "emoji": "🎲",
+      "category": "play",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 14621191,
+        "length": 11808,
+        "sourceKey": "ar/حَجَرُ نَرْد"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "شِطْرَنْجْ",
+      "meaning": "chess",
+      "emoji": "♟️",
+      "category": "play",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21293287,
+        "length": 11232,
+        "sourceKey": "ar/شِطْرَنْج"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "دَوّامَةْ",
+      "meaning": "carousel",
+      "emoji": "🎠",
+      "category": "play",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21304519,
+        "length": 11232,
+        "sourceKey": "ar/دَوّامَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "عَجَلَةٌدَوّارَةْ",
+      "meaning": "ferris wheel",
+      "emoji": "🎡",
+      "category": "play",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": true,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 14645527,
+        "length": 13536,
+        "sourceKey": "ar/عَجَلَةٌ دَوّارَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "كَأْسْ",
+      "meaning": "trophy",
+      "emoji": "🏆",
+      "category": "play",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21374215,
+        "length": 11232,
+        "sourceKey": "ar/كَأْس"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مِفَكّ",
+      "meaning": "screwdriver",
+      "emoji": "🪛",
+      "category": "play",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": false,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21385447,
+        "length": 11232,
+        "sourceKey": "ar/مِفَكّ"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "خُطّافْ",
+      "meaning": "hook",
+      "emoji": "🪝",
+      "category": "play",
+      "features": {
+        "harakat_present": [
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21452839,
+        "length": 11232,
+        "sourceKey": "ar/خُطّاف"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "فَأْسْ",
+      "meaning": "axe",
+      "emoji": "🪓",
+      "category": "play",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21475303,
+        "length": 11232,
+        "sourceKey": "ar/فَأْس"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مُنَبِّهْ",
+      "meaning": "alarm",
+      "emoji": "⏰",
+      "category": "play",
+      "features": {
+        "harakat_present": [
+          "ُ",
+          "َ",
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21464071,
+        "length": 11232,
+        "sourceKey": "ar/مُنَبِّه"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "تِنِسْ",
+      "meaning": "tennis",
+      "emoji": "🎾",
+      "category": "play",
+      "features": {
+        "harakat_present": [
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21486535,
+        "length": 11232,
+        "sourceKey": "ar/تِنِس"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مُرَبَّعْ",
+      "meaning": "square",
+      "emoji": "🟨",
+      "category": "shape",
+      "features": {
+        "harakat_present": [
+          "ُ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21553927,
+        "length": 11232,
+        "sourceKey": "ar/مُرَبَّع"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مُثَلَّثْ",
+      "meaning": "triangle",
+      "emoji": "🔺",
+      "category": "shape",
+      "features": {
+        "harakat_present": [
+          "ُ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21520231,
+        "length": 11232,
+        "sourceKey": "ar/مُثَلَّث"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "مُعَيَّنْ",
+      "meaning": "diamond",
+      "emoji": "🔷",
+      "category": "shape",
+      "features": {
+        "harakat_present": [
+          "ُ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21508999,
+        "length": 11232,
+        "sourceKey": "ar/مُعَيَّن"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "أَحْمَرْ",
+      "meaning": "red",
+      "emoji": "🔴",
+      "category": "shape",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21531463,
+        "length": 11232,
+        "sourceKey": "ar/أَحْمَر"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "أَزْرَقْ",
+      "meaning": "blue",
+      "emoji": "🔵",
+      "category": "shape",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21542695,
+        "length": 11232,
+        "sourceKey": "ar/أَزْرَق"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "أَصْفَرْ",
+      "meaning": "yellow",
+      "emoji": "🟡",
+      "category": "shape",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21576391,
+        "length": 11232,
+        "sourceKey": "ar/أَصْفَر"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "أَخْضَرْ",
+      "meaning": "green",
+      "emoji": "🟢",
+      "category": "shape",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21587623,
+        "length": 11232,
+        "sourceKey": "ar/أَخْضَر"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "بُنِّيّ",
+      "meaning": "brown",
+      "emoji": "🟤",
+      "category": "shape",
+      "features": {
+        "harakat_present": [
+          "ُ",
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": false,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21610087,
+        "length": 11232,
+        "sourceKey": "ar/بُنِّيّ"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "أَبْيَضْ",
+      "meaning": "white",
+      "emoji": "⚪",
+      "category": "shape",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21621319,
+        "length": 11232,
+        "sourceKey": "ar/أَبْيَض"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "أَسْوَدْ",
+      "meaning": "black",
+      "emoji": "⚫",
+      "category": "shape",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21632551,
+        "length": 11232,
+        "sourceKey": "ar/أَسْوَد"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "صِفْرْ",
+      "meaning": "zero",
+      "emoji": "0",
+      "category": "numbers",
+      "features": {
+        "harakat_present": [
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21643783,
+        "length": 11232,
+        "sourceKey": "ar/صِفْر"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "واحِدْ",
+      "meaning": "one",
+      "emoji": "1",
+      "category": "numbers",
+      "features": {
+        "harakat_present": [
+          "ِ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21655015,
+        "length": 11232,
+        "sourceKey": "ar/واحِد"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "أَرْبَعَةْ",
+      "meaning": "four",
+      "emoji": "4",
+      "category": "numbers",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21677479,
+        "length": 11232,
+        "sourceKey": "ar/أَرْبَعَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "خَمْسَةْ",
+      "meaning": "five",
+      "emoji": "5",
+      "category": "numbers",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21688711,
+        "length": 11232,
+        "sourceKey": "ar/خَمْسَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "سِتَّةْ",
+      "meaning": "six",
+      "emoji": "6",
+      "category": "numbers",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21699943,
+        "length": 11232,
+        "sourceKey": "ar/سِتَّة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "سَبْعَةْ",
+      "meaning": "seven",
+      "emoji": "7",
+      "category": "numbers",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21711175,
+        "length": 11232,
+        "sourceKey": "ar/سَبْعَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "تِسْعَةْ",
+      "meaning": "nine",
+      "emoji": "9",
+      "category": "numbers",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21733639,
+        "length": 11232,
+        "sourceKey": "ar/تِسْعَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "عَشَرَةْ",
+      "meaning": "ten",
+      "emoji": "10",
+      "category": "numbers",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21744871,
+        "length": 11232,
+        "sourceKey": "ar/عَشَرَة"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "أَحَدَعَشَرَ",
+      "meaning": "eleven",
+      "emoji": "11",
+      "category": "numbers",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": false,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 14763463,
+        "length": 11520,
+        "sourceKey": "ar/أَحَدَ عَشَرَ"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "أَرْبَعَةَعَشَرَ",
+      "meaning": "fourteen",
+      "emoji": "14",
+      "category": "numbers",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 14799895,
+        "length": 12816,
+        "sourceKey": "ar/أَرْبَعَةَ عَشَرَ"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "خَمْسَةَعَشَرَ",
+      "meaning": "fifteen",
+      "emoji": "15",
+      "category": "numbers",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 14826823,
+        "length": 12672,
+        "sourceKey": "ar/خَمْسَةَ عَشَرَ"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "سِتَّةَعَشَرَ",
+      "meaning": "sixteen",
+      "emoji": "16",
+      "category": "numbers",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": false,
+        "has_tanween": false,
+        "has_shadda": true
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 14839495,
+        "length": 12240,
+        "sourceKey": "ar/سِتَّةَ عَشَرَ"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "سَبْعَةَعَشَرَ",
+      "meaning": "seventeen",
+      "emoji": "17",
+      "category": "numbers",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 14851735,
+        "length": 12672,
+        "sourceKey": "ar/سَبْعَةَ عَشَرَ"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "تِسْعَةَعَشَرَ",
+      "meaning": "nineteen",
+      "emoji": "19",
+      "category": "numbers",
+      "features": {
+        "harakat_present": [
+          "ِ",
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 14878375,
+        "length": 12240,
+        "sourceKey": "ar/تِسْعَةَ عَشَرَ"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "رَمْلْ",
+      "meaning": "sand",
+      "emoji": "🏖️",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 21823495,
+        "length": 11232,
+        "sourceKey": "ar/رَمْل"
+      },
+      "review": "Needs fix"
+    },
+    {
+      "word": "نَدْفَةُثَلْجْ",
+      "meaning": "snowflake",
+      "emoji": "❄️",
+      "category": "nature",
+      "features": {
+        "harakat_present": [
+          "َ",
+          "ُ"
+        ],
+        "has_madd": false,
+        "has_sukoon": true,
+        "has_tanween": false,
+        "has_shadda": false
+      },
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 15335575,
+        "length": 12384,
+        "sourceKey": "ar/نَدْفَةُ ثَلْج"
+      },
+      "review": "Needs fix"
+    }
+  ]
+}

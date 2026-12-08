@@ -1,0 +1,3002 @@
+[
+ {
+  "en": "cat",
+  "ar": "قِطَّة",
+  "emoji": "🐈",
+  "category": "animals"
+ },
+ {
+  "en": "dog",
+  "ar": "كَلْب",
+  "emoji": "🐕",
+  "category": "animals"
+ },
+ {
+  "en": "rabbit",
+  "ar": "أَرْنَب",
+  "emoji": "🐇",
+  "category": "animals"
+ },
+ {
+  "en": "fox",
+  "ar": "ثَعْلَب",
+  "emoji": "🦊",
+  "category": "animals"
+ },
+ {
+  "en": "bear",
+  "ar": "دُبّ",
+  "emoji": "🐻",
+  "category": "animals"
+ },
+ {
+  "en": "lion",
+  "ar": "أَسَد",
+  "emoji": "🦁",
+  "category": "animals"
+ },
+ {
+  "en": "tiger",
+  "ar": "نَمِر",
+  "emoji": "🐅",
+  "category": "animals"
+ },
+ {
+  "en": "horse",
+  "ar": "حِصان",
+  "emoji": "🐎",
+  "category": "animals"
+ },
+ {
+  "en": "cow",
+  "ar": "بَقَرَة",
+  "emoji": "🐄",
+  "category": "animals"
+ },
+ {
+  "en": "goat",
+  "ar": "ماعِز",
+  "emoji": "🐐",
+  "category": "animals"
+ },
+ {
+  "en": "sheep",
+  "ar": "خَروف",
+  "emoji": "🐑",
+  "category": "animals"
+ },
+ {
+  "en": "camel",
+  "ar": "جَمَل",
+  "emoji": "🐪",
+  "category": "animals"
+ },
+ {
+  "en": "giraffe",
+  "ar": "زَرافَة",
+  "emoji": "🦒",
+  "category": "animals"
+ },
+ {
+  "en": "elephant",
+  "ar": "فيل",
+  "emoji": "🐘",
+  "category": "animals"
+ },
+ {
+  "en": "zebra",
+  "ar": "حِمارٌ وَحْشِيّ",
+  "emoji": "🦓",
+  "category": "animals"
+ },
+ {
+  "en": "monkey",
+  "ar": "قِرْد",
+  "emoji": "🐒",
+  "category": "animals"
+ },
+ {
+  "en": "bat",
+  "ar": "خُفّاش",
+  "emoji": "🦇",
+  "category": "animals"
+ },
+ {
+  "en": "mouse",
+  "ar": "فَأْر",
+  "emoji": "🐁",
+  "category": "animals"
+ },
+ {
+  "en": "hedgehog",
+  "ar": "قُنْفُذ",
+  "emoji": "🦔",
+  "category": "animals"
+ },
+ {
+  "en": "whale",
+  "ar": "حوت",
+  "emoji": "🐋",
+  "category": "animals"
+ },
+ {
+  "en": "dolphin",
+  "ar": "دُلْفين",
+  "emoji": "🐬",
+  "category": "animals"
+ },
+ {
+  "en": "shark",
+  "ar": "قِرْش",
+  "emoji": "🦈",
+  "category": "animals"
+ },
+ {
+  "en": "fish",
+  "ar": "سَمَكَة",
+  "emoji": "🐟",
+  "category": "animals"
+ },
+ {
+  "en": "octopus",
+  "ar": "أُخْطُبوط",
+  "emoji": "🐙",
+  "category": "animals"
+ },
+ {
+  "en": "shrimp",
+  "ar": "رُوبِيان",
+  "emoji": "🦐",
+  "category": "animals"
+ },
+ {
+  "en": "crab",
+  "ar": "سَرَطانُ البَحْر",
+  "emoji": "🦀",
+  "category": "animals"
+ },
+ {
+  "en": "shell",
+  "ar": "صَدَفَة",
+  "emoji": "🐚",
+  "category": "animals"
+ },
+ {
+  "en": "coral",
+  "ar": "مَرْجان",
+  "emoji": "🪸",
+  "category": "animals"
+ },
+ {
+  "en": "bird",
+  "ar": "طائِر",
+  "emoji": "🐦",
+  "category": "animals"
+ },
+ {
+  "en": "parrot",
+  "ar": "بَبَّغاء",
+  "emoji": "🦜",
+  "category": "animals"
+ },
+ {
+  "en": "dove",
+  "ar": "حَمامَة",
+  "emoji": "🕊️",
+  "category": "animals"
+ },
+ {
+  "en": "duck",
+  "ar": "بَطَّة",
+  "emoji": "🦆",
+  "category": "animals"
+ },
+ {
+  "en": "owl",
+  "ar": "بومَة",
+  "emoji": "🦉",
+  "category": "animals"
+ },
+ {
+  "en": "penguin",
+  "ar": "بِطْريق",
+  "emoji": "🐧",
+  "category": "animals"
+ },
+ {
+  "en": "hen",
+  "ar": "دَجاجَة",
+  "emoji": "🐔",
+  "category": "animals"
+ },
+ {
+  "en": "chick",
+  "ar": "كَتْكوت",
+  "emoji": "🐥",
+  "category": "animals"
+ },
+ {
+  "en": "nest",
+  "ar": "عُشّ",
+  "emoji": "🪺",
+  "category": "animals"
+ },
+ {
+  "en": "bee",
+  "ar": "نَحْلَة",
+  "emoji": "🐝",
+  "category": "animals"
+ },
+ {
+  "en": "ant",
+  "ar": "نَمْلَة",
+  "emoji": "🐜",
+  "category": "animals"
+ },
+ {
+  "en": "butterfly",
+  "ar": "فَراشَة",
+  "emoji": "🦋",
+  "category": "animals"
+ },
+ {
+  "en": "snail",
+  "ar": "حَلَزون",
+  "emoji": "🐌",
+  "category": "animals"
+ },
+ {
+  "en": "worm",
+  "ar": "دودَة",
+  "emoji": "🪱",
+  "category": "animals"
+ },
+ {
+  "en": "spider",
+  "ar": "عَنْكَبوت",
+  "emoji": "🕷️",
+  "category": "animals"
+ },
+ {
+  "en": "turtle",
+  "ar": "سُلَحْفاة",
+  "emoji": "🐢",
+  "category": "animals"
+ },
+ {
+  "en": "frog",
+  "ar": "ضِفْدَع",
+  "emoji": "🐸",
+  "category": "animals"
+ },
+ {
+  "en": "snake",
+  "ar": "ثُعْبان",
+  "emoji": "🐍",
+  "category": "animals"
+ },
+ {
+  "en": "apple",
+  "ar": "تُفّاحَة",
+  "emoji": "🍎",
+  "category": "food"
+ },
+ {
+  "en": "pear",
+  "ar": "كُمَّثْرى",
+  "emoji": "🍐",
+  "category": "food"
+ },
+ {
+  "en": "banana",
+  "ar": "مَوْزَة",
+  "emoji": "🍌",
+  "category": "food"
+ },
+ {
+  "en": "peach",
+  "ar": "خَوْخَة",
+  "emoji": "🍑",
+  "category": "food"
+ },
+ {
+  "en": "cherry",
+  "ar": "كَرَز",
+  "emoji": "🍒",
+  "category": "food"
+ },
+ {
+  "en": "grapes",
+  "ar": "عِنَب",
+  "emoji": "🍇",
+  "category": "food"
+ },
+ {
+  "en": "melon",
+  "ar": "شَمّام",
+  "emoji": "🍈",
+  "category": "food"
+ },
+ {
+  "en": "watermelon",
+  "ar": "بِطّيخ",
+  "emoji": "🍉",
+  "category": "food"
+ },
+ {
+  "en": "lemon",
+  "ar": "لَيْمونَة",
+  "emoji": "🍋",
+  "category": "food"
+ },
+ {
+  "en": "orange",
+  "ar": "بُرْتُقالَة",
+  "emoji": "🍊",
+  "category": "food"
+ },
+ {
+  "en": "pineapple",
+  "ar": "أَناناس",
+  "emoji": "🍍",
+  "category": "food"
+ },
+ {
+  "en": "mango",
+  "ar": "مانْجو",
+  "emoji": "🥭",
+  "category": "food"
+ },
+ {
+  "en": "strawberry",
+  "ar": "فَراوِلَة",
+  "emoji": "🍓",
+  "category": "food"
+ },
+ {
+  "en": "blueberry",
+  "ar": "توتٌ أَزْرَق",
+  "emoji": "🫐",
+  "category": "food"
+ },
+ {
+  "en": "kiwi",
+  "ar": "كيوي",
+  "emoji": "🥝",
+  "category": "food"
+ },
+ {
+  "en": "coconut",
+  "ar": "جَوْزُ الهِنْد",
+  "emoji": "🥥",
+  "category": "food"
+ },
+ {
+  "en": "olive",
+  "ar": "زَيْتونَة",
+  "emoji": "🫒",
+  "category": "food"
+ },
+ {
+  "en": "avocado",
+  "ar": "أَفوكادو",
+  "emoji": "🥑",
+  "category": "food"
+ },
+ {
+  "en": "tomato",
+  "ar": "طَماطِم",
+  "emoji": "🍅",
+  "category": "food"
+ },
+ {
+  "en": "eggplant",
+  "ar": "باذِنْجان",
+  "emoji": "🍆",
+  "category": "food"
+ },
+ {
+  "en": "potato",
+  "ar": "بَطاطِس",
+  "emoji": "🥔",
+  "category": "food"
+ },
+ {
+  "en": "carrot",
+  "ar": "جَزَرَة",
+  "emoji": "🥕",
+  "category": "food"
+ },
+ {
+  "en": "corn",
+  "ar": "ذُرَة",
+  "emoji": "🌽",
+  "category": "food"
+ },
+ {
+  "en": "pepper",
+  "ar": "فُلْفُل",
+  "emoji": "🫑",
+  "category": "food"
+ },
+ {
+  "en": "cucumber",
+  "ar": "خِيارَة",
+  "emoji": "🥒",
+  "category": "food"
+ },
+ {
+  "en": "lettuce",
+  "ar": "خَسّ",
+  "emoji": "🥬",
+  "category": "food"
+ },
+ {
+  "en": "garlic",
+  "ar": "ثوم",
+  "emoji": "🧄",
+  "category": "food"
+ },
+ {
+  "en": "onion",
+  "ar": "بَصَلَة",
+  "emoji": "🧅",
+  "category": "food"
+ },
+ {
+  "en": "beans",
+  "ar": "فاصولِيا",
+  "emoji": "🫘",
+  "category": "food"
+ },
+ {
+  "en": "peas",
+  "ar": "بازِلّاء",
+  "emoji": "🫛",
+  "category": "food"
+ },
+ {
+  "en": "bread",
+  "ar": "خُبْز",
+  "emoji": "🍞",
+  "category": "food"
+ },
+ {
+  "en": "cheese",
+  "ar": "جُبْن",
+  "emoji": "🧀",
+  "category": "food"
+ },
+ {
+  "en": "egg",
+  "ar": "بَيْضَة",
+  "emoji": "🥚",
+  "category": "food"
+ },
+ {
+  "en": "butter",
+  "ar": "زُبْدَة",
+  "emoji": "🧈",
+  "category": "food"
+ },
+ {
+  "en": "milk",
+  "ar": "حَليب",
+  "emoji": "🥛",
+  "category": "food"
+ },
+ {
+  "en": "honey",
+  "ar": "عَسَل",
+  "emoji": "🍯",
+  "category": "food"
+ },
+ {
+  "en": "salt",
+  "ar": "مِلْح",
+  "emoji": "🧂",
+  "category": "food"
+ },
+ {
+  "en": "rice",
+  "ar": "أَرُزّ",
+  "emoji": "🍚",
+  "category": "food"
+ },
+ {
+  "en": "cake",
+  "ar": "كَعْكَة",
+  "emoji": "🎂",
+  "category": "food"
+ },
+ {
+  "en": "juice",
+  "ar": "عَصير",
+  "emoji": "🧃",
+  "category": "food"
+ },
+ {
+  "en": "water",
+  "ar": "ماء",
+  "emoji": "💧",
+  "category": "food"
+ },
+ {
+  "en": "wheat",
+  "ar": "قَمْح",
+  "emoji": "🌾",
+  "category": "food"
+ },
+ {
+  "en": "sun",
+  "ar": "شَمْس",
+  "emoji": "☀️",
+  "category": "nature"
+ },
+ {
+  "en": "moon",
+  "ar": "قَمَر",
+  "emoji": "🌙",
+  "category": "nature"
+ },
+ {
+  "en": "star",
+  "ar": "نَجْمَة",
+  "emoji": "⭐",
+  "category": "nature"
+ },
+ {
+  "en": "earth",
+  "ar": "الأَرْض",
+  "emoji": "🌍",
+  "category": "nature"
+ },
+ {
+  "en": "planet",
+  "ar": "كَوْكَب",
+  "emoji": "🪐",
+  "category": "nature"
+ },
+ {
+  "en": "cloud",
+  "ar": "سَحابَة",
+  "emoji": "☁️",
+  "category": "nature"
+ },
+ {
+  "en": "rain",
+  "ar": "مَطَر",
+  "emoji": "🌧️",
+  "category": "nature"
+ },
+ {
+  "en": "snow",
+  "ar": "ثَلْج",
+  "emoji": "❄️",
+  "category": "nature"
+ },
+ {
+  "en": "wind",
+  "ar": "رِيح",
+  "emoji": "🌬️",
+  "category": "nature"
+ },
+ {
+  "en": "lightning",
+  "ar": "بَرْق",
+  "emoji": "⚡",
+  "category": "nature"
+ },
+ {
+  "en": "rainbow",
+  "ar": "قَوْسُ قُزَح",
+  "emoji": "🌈",
+  "category": "nature"
+ },
+ {
+  "en": "sunshine",
+  "ar": "ضَوْءُ الشَّمْس",
+  "emoji": "🌞",
+  "category": "nature"
+ },
+ {
+  "en": "fog",
+  "ar": "ضَباب",
+  "emoji": "🌫️",
+  "category": "nature"
+ },
+ {
+  "en": "wave",
+  "ar": "مَوْجَة",
+  "emoji": "🌊",
+  "category": "nature"
+ },
+ {
+  "en": "rock",
+  "ar": "صَخْرَة",
+  "emoji": "🪨",
+  "category": "nature"
+ },
+ {
+  "en": "mountain",
+  "ar": "جَبَل",
+  "emoji": "⛰️",
+  "category": "nature"
+ },
+ {
+  "en": "volcano",
+  "ar": "بُرْكان",
+  "emoji": "🌋",
+  "category": "nature"
+ },
+ {
+  "en": "desert",
+  "ar": "صَحْراء",
+  "emoji": "🏜️",
+  "category": "nature"
+ },
+ {
+  "en": "island",
+  "ar": "جَزيرَة",
+  "emoji": "🏝️",
+  "category": "nature"
+ },
+ {
+  "en": "beach",
+  "ar": "شاطِئ",
+  "emoji": "🏖️",
+  "category": "nature"
+ },
+ {
+  "en": "tent",
+  "ar": "خَيْمَة",
+  "emoji": "⛺",
+  "category": "nature"
+ },
+ {
+  "en": "tree",
+  "ar": "شَجَرَة",
+  "emoji": "🌳",
+  "category": "nature"
+ },
+ {
+  "en": "palm",
+  "ar": "نَخْلَة",
+  "emoji": "🌴",
+  "category": "nature"
+ },
+ {
+  "en": "cactus",
+  "ar": "صَبّار",
+  "emoji": "🌵",
+  "category": "nature"
+ },
+ {
+  "en": "seedling",
+  "ar": "شَتْلَة",
+  "emoji": "🌱",
+  "category": "nature"
+ },
+ {
+  "en": "leaf",
+  "ar": "وَرَقَةُ شَجَر",
+  "emoji": "🍃",
+  "category": "nature"
+ },
+ {
+  "en": "log",
+  "ar": "جِذْع",
+  "emoji": "🪵",
+  "category": "nature"
+ },
+ {
+  "en": "flower",
+  "ar": "زَهْرَة",
+  "emoji": "🌸",
+  "category": "nature"
+ },
+ {
+  "en": "rose",
+  "ar": "وَرْدَة",
+  "emoji": "🌹",
+  "category": "nature"
+ },
+ {
+  "en": "tulip",
+  "ar": "توليب",
+  "emoji": "🌷",
+  "category": "nature"
+ },
+ {
+  "en": "sunflower",
+  "ar": "عَبّادُ الشَّمْس",
+  "emoji": "🌻",
+  "category": "nature"
+ },
+ {
+  "en": "door",
+  "ar": "باب",
+  "emoji": "🚪",
+  "category": "home"
+ },
+ {
+  "en": "window",
+  "ar": "نافِذَة",
+  "emoji": "🪟",
+  "category": "home"
+ },
+ {
+  "en": "chair",
+  "ar": "كُرْسِيّ",
+  "emoji": "🪑",
+  "category": "home"
+ },
+ {
+  "en": "bed",
+  "ar": "سَرير",
+  "emoji": "🛏️",
+  "category": "home"
+ },
+ {
+  "en": "clock",
+  "ar": "ساعَة",
+  "emoji": "🕐",
+  "category": "home"
+ },
+ {
+  "en": "mirror",
+  "ar": "مِرْآة",
+  "emoji": "🪞",
+  "category": "home"
+ },
+ {
+  "en": "soap",
+  "ar": "صابُون",
+  "emoji": "🧼",
+  "category": "home"
+ },
+ {
+  "en": "comb",
+  "ar": "مُشْط",
+  "emoji": "🪮",
+  "category": "home"
+ },
+ {
+  "en": "broom",
+  "ar": "مِكْنَسَة",
+  "emoji": "🧹",
+  "category": "home"
+ },
+ {
+  "en": "basket",
+  "ar": "سَلَّة",
+  "emoji": "🧺",
+  "category": "home"
+ },
+ {
+  "en": "bucket",
+  "ar": "دَلْو",
+  "emoji": "🪣",
+  "category": "home"
+ },
+ {
+  "en": "key",
+  "ar": "مِفْتاح",
+  "emoji": "🔑",
+  "category": "home"
+ },
+ {
+  "en": "lock",
+  "ar": "قُفْل",
+  "emoji": "🔒",
+  "category": "home"
+ },
+ {
+  "en": "box",
+  "ar": "صُنْدوق",
+  "emoji": "📦",
+  "category": "home"
+ },
+ {
+  "en": "bag",
+  "ar": "حَقيبَة",
+  "emoji": "👜",
+  "category": "home"
+ },
+ {
+  "en": "book",
+  "ar": "كِتاب",
+  "emoji": "📖",
+  "category": "home"
+ },
+ {
+  "en": "notebook",
+  "ar": "دَفْتَر",
+  "emoji": "📓",
+  "category": "home"
+ },
+ {
+  "en": "paper",
+  "ar": "وَرَقَة",
+  "emoji": "📄",
+  "category": "home"
+ },
+ {
+  "en": "pencil",
+  "ar": "قَلَمُ رَصاص",
+  "emoji": "✏️",
+  "category": "home"
+ },
+ {
+  "en": "pen",
+  "ar": "قَلَمُ حِبْر",
+  "emoji": "🖊️",
+  "category": "home"
+ },
+ {
+  "en": "crayon",
+  "ar": "قَلَمُ تَلْوين",
+  "emoji": "🖍️",
+  "category": "home"
+ },
+ {
+  "en": "ruler",
+  "ar": "مِسْطَرَة",
+  "emoji": "📏",
+  "category": "home"
+ },
+ {
+  "en": "scissors",
+  "ar": "مِقَصّ",
+  "emoji": "✂️",
+  "category": "home"
+ },
+ {
+  "en": "pin",
+  "ar": "دَبّوس",
+  "emoji": "📌",
+  "category": "home"
+ },
+ {
+  "en": "map",
+  "ar": "خَريطَة",
+  "emoji": "🗺️",
+  "category": "home"
+ },
+ {
+  "en": "thread",
+  "ar": "خَيْط",
+  "emoji": "🧵",
+  "category": "home"
+ },
+ {
+  "en": "gift",
+  "ar": "هَدِيَّة",
+  "emoji": "🎁",
+  "category": "home"
+ },
+ {
+  "en": "balloon",
+  "ar": "بالون",
+  "emoji": "🎈",
+  "category": "home"
+ },
+ {
+  "en": "bell",
+  "ar": "جَرَس",
+  "emoji": "🔔",
+  "category": "home"
+ },
+ {
+  "en": "camera",
+  "ar": "كاميرا",
+  "emoji": "📷",
+  "category": "home"
+ },
+ {
+  "en": "umbrella",
+  "ar": "مِظَلَّة",
+  "emoji": "☂️",
+  "category": "home"
+ },
+ {
+  "en": "plate",
+  "ar": "طَبَق",
+  "emoji": "🍽️",
+  "category": "home"
+ },
+ {
+  "en": "fork",
+  "ar": "شَوْكَة",
+  "emoji": "🍴",
+  "category": "home"
+ },
+ {
+  "en": "spoon",
+  "ar": "مِلْعَقَة",
+  "emoji": "🥄",
+  "category": "home"
+ },
+ {
+  "en": "cup",
+  "ar": "كوب",
+  "emoji": "🥤",
+  "category": "home"
+ },
+ {
+  "en": "pot",
+  "ar": "قِدْر",
+  "emoji": "🍲",
+  "category": "home"
+ },
+ {
+  "en": "jar",
+  "ar": "مِرْطَبان",
+  "emoji": "🫙",
+  "category": "home"
+ },
+ {
+  "en": "bottle",
+  "ar": "زُجاجَة",
+  "emoji": "🍼",
+  "category": "home"
+ },
+ {
+  "en": "car",
+  "ar": "سَيّارَة",
+  "emoji": "🚗",
+  "category": "travel"
+ },
+ {
+  "en": "taxi",
+  "ar": "سَيّارَةُ أُجْرَة",
+  "emoji": "🚕",
+  "category": "travel"
+ },
+ {
+  "en": "bus",
+  "ar": "حافِلَة",
+  "emoji": "🚌",
+  "category": "travel"
+ },
+ {
+  "en": "truck",
+  "ar": "شاحِنَة",
+  "emoji": "🚚",
+  "category": "travel"
+ },
+ {
+  "en": "tractor",
+  "ar": "جَرّار",
+  "emoji": "🚜",
+  "category": "travel"
+ },
+ {
+  "en": "train",
+  "ar": "قِطار",
+  "emoji": "🚂",
+  "category": "travel"
+ },
+ {
+  "en": "tram",
+  "ar": "تْرام",
+  "emoji": "🚊",
+  "category": "travel"
+ },
+ {
+  "en": "bicycle",
+  "ar": "دَرّاجَة",
+  "emoji": "🚲",
+  "category": "travel"
+ },
+ {
+  "en": "airplane",
+  "ar": "طائِرَة",
+  "emoji": "✈️",
+  "category": "travel"
+ },
+ {
+  "en": "helicopter",
+  "ar": "مِرْوَحِيَّة",
+  "emoji": "🚁",
+  "category": "travel"
+ },
+ {
+  "en": "rocket",
+  "ar": "صارُوخ",
+  "emoji": "🚀",
+  "category": "travel"
+ },
+ {
+  "en": "ship",
+  "ar": "سَفينَة",
+  "emoji": "🚢",
+  "category": "travel"
+ },
+ {
+  "en": "boat",
+  "ar": "قارِب",
+  "emoji": "🛶",
+  "category": "travel"
+ },
+ {
+  "en": "anchor",
+  "ar": "مِرْساة",
+  "emoji": "⚓",
+  "category": "travel"
+ },
+ {
+  "en": "wheel",
+  "ar": "عَجَلَة",
+  "emoji": "🛞",
+  "category": "travel"
+ },
+ {
+  "en": "school",
+  "ar": "مَدْرَسَة",
+  "emoji": "🏫",
+  "category": "travel"
+ },
+ {
+  "en": "hospital",
+  "ar": "مُسْتَشْفى",
+  "emoji": "🏥",
+  "category": "travel"
+ },
+ {
+  "en": "castle",
+  "ar": "قَلْعَة",
+  "emoji": "🏰",
+  "category": "travel"
+ },
+ {
+  "en": "mosque",
+  "ar": "مَسْجِد",
+  "emoji": "🕌",
+  "category": "travel"
+ },
+ {
+  "en": "bridge",
+  "ar": "جِسْر",
+  "emoji": "🌉",
+  "category": "travel"
+ },
+ {
+  "en": "eye",
+  "ar": "عَيْن",
+  "emoji": "👁️",
+  "category": "body"
+ },
+ {
+  "en": "ear",
+  "ar": "أُذُن",
+  "emoji": "👂",
+  "category": "body"
+ },
+ {
+  "en": "nose",
+  "ar": "أَنْف",
+  "emoji": "👃",
+  "category": "body"
+ },
+ {
+  "en": "mouth",
+  "ar": "فَم",
+  "emoji": "👄",
+  "category": "body"
+ },
+ {
+  "en": "tongue",
+  "ar": "لِسان",
+  "emoji": "👅",
+  "category": "body"
+ },
+ {
+  "en": "tooth",
+  "ar": "سِنّ",
+  "emoji": "🦷",
+  "category": "body"
+ },
+ {
+  "en": "hand",
+  "ar": "يَد",
+  "emoji": "✋",
+  "category": "body"
+ },
+ {
+  "en": "arm",
+  "ar": "ذِراع",
+  "emoji": "💪",
+  "category": "body"
+ },
+ {
+  "en": "leg",
+  "ar": "ساق",
+  "emoji": "🦵",
+  "category": "body"
+ },
+ {
+  "en": "foot",
+  "ar": "قَدَم",
+  "emoji": "🦶",
+  "category": "body"
+ },
+ {
+  "en": "finger",
+  "ar": "إِصْبَع",
+  "emoji": "☝️",
+  "category": "body"
+ },
+ {
+  "en": "hat",
+  "ar": "قُبَّعَة",
+  "emoji": "👒",
+  "category": "body"
+ },
+ {
+  "en": "crown",
+  "ar": "تاج",
+  "emoji": "👑",
+  "category": "body"
+ },
+ {
+  "en": "shirt",
+  "ar": "قَميص",
+  "emoji": "👕",
+  "category": "body"
+ },
+ {
+  "en": "coat",
+  "ar": "مِعْطَف",
+  "emoji": "🧥",
+  "category": "body"
+ },
+ {
+  "en": "scarf",
+  "ar": "وِشاح",
+  "emoji": "🧣",
+  "category": "body"
+ },
+ {
+  "en": "gloves",
+  "ar": "قُفّازات",
+  "emoji": "🧤",
+  "category": "body"
+ },
+ {
+  "en": "socks",
+  "ar": "جَوارِب",
+  "emoji": "🧦",
+  "category": "body"
+ },
+ {
+  "en": "shoe",
+  "ar": "حِذاء",
+  "emoji": "👞",
+  "category": "body"
+ },
+ {
+  "en": "dress",
+  "ar": "فُسْتان",
+  "emoji": "👗",
+  "category": "body"
+ },
+ {
+  "en": "ring",
+  "ar": "خاتَم",
+  "emoji": "💍",
+  "category": "body"
+ },
+ {
+  "en": "helmet",
+  "ar": "خوذَة",
+  "emoji": "⛑️",
+  "category": "body"
+ },
+ {
+  "en": "ball",
+  "ar": "كُرَة",
+  "emoji": "⚽",
+  "category": "play"
+ },
+ {
+  "en": "kite",
+  "ar": "طائِرَةٌ وَرَقِيَّة",
+  "emoji": "🪁",
+  "category": "play"
+ },
+ {
+  "en": "puzzle",
+  "ar": "أُحْجِيَة",
+  "emoji": "🧩",
+  "category": "play"
+ },
+ {
+  "en": "teddy bear",
+  "ar": "دُبٌّ قُماشِيّ",
+  "emoji": "🧸",
+  "category": "play"
+ },
+ {
+  "en": "slide",
+  "ar": "زُحْلوقَة",
+  "emoji": "🛝",
+  "category": "play"
+ },
+ {
+  "en": "drum",
+  "ar": "طَبْل",
+  "emoji": "🥁",
+  "category": "play"
+ },
+ {
+  "en": "guitar",
+  "ar": "غيتار",
+  "emoji": "🎸",
+  "category": "play"
+ },
+ {
+  "en": "violin",
+  "ar": "كَمان",
+  "emoji": "🎻",
+  "category": "play"
+ },
+ {
+  "en": "piano",
+  "ar": "بيانو",
+  "emoji": "🎹",
+  "category": "play"
+ },
+ {
+  "en": "flute",
+  "ar": "ناي",
+  "emoji": "🪈",
+  "category": "play"
+ },
+ {
+  "en": "flag",
+  "ar": "عَلَم",
+  "emoji": "🚩",
+  "category": "play"
+ },
+ {
+  "en": "net",
+  "ar": "شَبَكَة",
+  "emoji": "🥅",
+  "category": "play"
+ },
+ {
+  "en": "target",
+  "ar": "هَدَف",
+  "emoji": "🎯",
+  "category": "play"
+ },
+ {
+  "en": "hammer",
+  "ar": "مِطْرَقَة",
+  "emoji": "🔨",
+  "category": "play"
+ },
+ {
+  "en": "wrench",
+  "ar": "مِفْتاحُ رَبْط",
+  "emoji": "🔧",
+  "category": "play"
+ },
+ {
+  "en": "ladder",
+  "ar": "سُلَّم",
+  "emoji": "🪜",
+  "category": "play"
+ },
+ {
+  "en": "brick",
+  "ar": "طوبَة",
+  "emoji": "🧱",
+  "category": "play"
+ },
+ {
+  "en": "gear",
+  "ar": "تُرْس",
+  "emoji": "⚙️",
+  "category": "play"
+ },
+ {
+  "en": "chain",
+  "ar": "سِلْسِلَة",
+  "emoji": "⛓️",
+  "category": "play"
+ },
+ {
+  "en": "rope",
+  "ar": "حَبْل",
+  "emoji": "🪢",
+  "category": "play"
+ },
+ {
+  "en": "compass",
+  "ar": "بوصَلَة",
+  "emoji": "🧭",
+  "category": "play"
+ },
+ {
+  "en": "telescope",
+  "ar": "مِقْراب",
+  "emoji": "🔭",
+  "category": "play"
+ },
+ {
+  "en": "microscope",
+  "ar": "مِجْهَر",
+  "emoji": "🔬",
+  "category": "play"
+ },
+ {
+  "en": "hamster",
+  "ar": "هامِسْتَر",
+  "emoji": "🐹",
+  "category": "animals"
+ },
+ {
+  "en": "wolf",
+  "ar": "ذِئْب",
+  "emoji": "🐺",
+  "category": "animals"
+ },
+ {
+  "en": "panda",
+  "ar": "بانْدا",
+  "emoji": "🐼",
+  "category": "animals"
+ },
+ {
+  "en": "leopard",
+  "ar": "نَمِرٌ مُرَقَّط",
+  "emoji": "🐆",
+  "category": "animals"
+ },
+ {
+  "en": "ox",
+  "ar": "ثَوْر",
+  "emoji": "🐂",
+  "category": "animals"
+ },
+ {
+  "en": "buffalo",
+  "ar": "جاموس",
+  "emoji": "🐃",
+  "category": "animals"
+ },
+ {
+  "en": "ram",
+  "ar": "كَبْش",
+  "emoji": "🐏",
+  "category": "animals"
+ },
+ {
+  "en": "rhino",
+  "ar": "وَحيدُ القَرْن",
+  "emoji": "🦏",
+  "category": "animals"
+ },
+ {
+  "en": "hippo",
+  "ar": "فَرَسُ النَّهْر",
+  "emoji": "🦛",
+  "category": "animals"
+ },
+ {
+  "en": "gorilla",
+  "ar": "غوريلا",
+  "emoji": "🦍",
+  "category": "animals"
+ },
+ {
+  "en": "koala",
+  "ar": "كوالا",
+  "emoji": "🐨",
+  "category": "animals"
+ },
+ {
+  "en": "otter",
+  "ar": "قُضاعَة",
+  "emoji": "🦦",
+  "category": "animals"
+ },
+ {
+  "en": "kangaroo",
+  "ar": "كَنْغَر",
+  "emoji": "🦘",
+  "category": "animals"
+ },
+ {
+  "en": "sloth",
+  "ar": "كَسْلان",
+  "emoji": "🦥",
+  "category": "animals"
+ },
+ {
+  "en": "badger",
+  "ar": "غُرَيْر",
+  "emoji": "🦡",
+  "category": "animals"
+ },
+ {
+  "en": "beaver",
+  "ar": "قُنْدُس",
+  "emoji": "🦫",
+  "category": "animals"
+ },
+ {
+  "en": "skunk",
+  "ar": "ظَرِبان",
+  "emoji": "🦨",
+  "category": "animals"
+ },
+ {
+  "en": "raccoon",
+  "ar": "راقون",
+  "emoji": "🦝",
+  "category": "animals"
+ },
+ {
+  "en": "deer",
+  "ar": "أَيِّل",
+  "emoji": "🦌",
+  "category": "animals"
+ },
+ {
+  "en": "llama",
+  "ar": "لاما",
+  "emoji": "🦙",
+  "category": "animals"
+ },
+ {
+  "en": "boar",
+  "ar": "خِنْزيرٌ بَرِّيّ",
+  "emoji": "🐗",
+  "category": "animals"
+ },
+ {
+  "en": "pig",
+  "ar": "خِنْزير",
+  "emoji": "🐖",
+  "category": "animals"
+ },
+ {
+  "en": "donkey",
+  "ar": "حِمار",
+  "emoji": "🫏",
+  "category": "animals"
+ },
+ {
+  "en": "moose",
+  "ar": "مُوظ",
+  "emoji": "🫎",
+  "category": "animals"
+ },
+ {
+  "en": "mammoth",
+  "ar": "ماموث",
+  "emoji": "🦣",
+  "category": "animals"
+ },
+ {
+  "en": "seal",
+  "ar": "فُقْمَة",
+  "emoji": "🦭",
+  "category": "animals"
+ },
+ {
+  "en": "squid",
+  "ar": "حَبّار",
+  "emoji": "🦑",
+  "category": "animals"
+ },
+ {
+  "en": "lobster",
+  "ar": "كَرْكَنْد",
+  "emoji": "🦞",
+  "category": "animals"
+ },
+ {
+  "en": "jellyfish",
+  "ar": "قِنْديلُ البَحْر",
+  "emoji": "🪼",
+  "category": "animals"
+ },
+ {
+  "en": "goose",
+  "ar": "إِوَزَّة",
+  "emoji": "🪿",
+  "category": "animals"
+ },
+ {
+  "en": "swan",
+  "ar": "بَجَعَة",
+  "emoji": "🦢",
+  "category": "animals"
+ },
+ {
+  "en": "flamingo",
+  "ar": "نُحام",
+  "emoji": "🦩",
+  "category": "animals"
+ },
+ {
+  "en": "peacock",
+  "ar": "طاووس",
+  "emoji": "🦚",
+  "category": "animals"
+ },
+ {
+  "en": "eagle",
+  "ar": "عُقاب",
+  "emoji": "🦅",
+  "category": "animals"
+ },
+ {
+  "en": "rooster",
+  "ar": "ديك",
+  "emoji": "🐓",
+  "category": "animals"
+ },
+ {
+  "en": "turkey",
+  "ar": "ديكٌ روميّ",
+  "emoji": "🦃",
+  "category": "animals"
+ },
+ {
+  "en": "feather",
+  "ar": "ريشَة",
+  "emoji": "🪶",
+  "category": "animals"
+ },
+ {
+  "en": "wing",
+  "ar": "جَناح",
+  "emoji": "🪽",
+  "category": "animals"
+ },
+ {
+  "en": "web",
+  "ar": "شَبَكَةُ عَنْكَبوت",
+  "emoji": "🕸️",
+  "category": "animals"
+ },
+ {
+  "en": "mosquito",
+  "ar": "بَعوضَة",
+  "emoji": "🦟",
+  "category": "animals"
+ },
+ {
+  "en": "beetle",
+  "ar": "خُنْفُساء",
+  "emoji": "🪲",
+  "category": "animals"
+ },
+ {
+  "en": "ladybug",
+  "ar": "دُعْسوقَة",
+  "emoji": "🐞",
+  "category": "animals"
+ },
+ {
+  "en": "fly",
+  "ar": "ذُبابَة",
+  "emoji": "🪰",
+  "category": "animals"
+ },
+ {
+  "en": "cricket",
+  "ar": "صُرْصورُ اللَّيْل",
+  "emoji": "🦗",
+  "category": "animals"
+ },
+ {
+  "en": "scorpion",
+  "ar": "عَقْرَب",
+  "emoji": "🦂",
+  "category": "animals"
+ },
+ {
+  "en": "lizard",
+  "ar": "سِحْلِيَّة",
+  "emoji": "🦎",
+  "category": "animals"
+ },
+ {
+  "en": "crocodile",
+  "ar": "تِمْساح",
+  "emoji": "🐊",
+  "category": "animals"
+ },
+ {
+  "en": "dinosaur",
+  "ar": "ديناصور",
+  "emoji": "🦖",
+  "category": "animals"
+ },
+ {
+  "en": "broccoli",
+  "ar": "بروكُلي",
+  "emoji": "🥦",
+  "category": "food"
+ },
+ {
+  "en": "ginger",
+  "ar": "زَنْجَبيل",
+  "emoji": "🫚",
+  "category": "food"
+ },
+ {
+  "en": "peanuts",
+  "ar": "فولٌ سودانيّ",
+  "emoji": "🥜",
+  "category": "food"
+ },
+ {
+  "en": "chestnut",
+  "ar": "كَسْتَناء",
+  "emoji": "🌰",
+  "category": "food"
+ },
+ {
+  "en": "mushroom",
+  "ar": "فِطْر",
+  "emoji": "🍄",
+  "category": "food"
+ },
+ {
+  "en": "croissant",
+  "ar": "كُرواسون",
+  "emoji": "🥐",
+  "category": "food"
+ },
+ {
+  "en": "pancakes",
+  "ar": "فَطائِر",
+  "emoji": "🥞",
+  "category": "food"
+ },
+ {
+  "en": "waffle",
+  "ar": "وافِل",
+  "emoji": "🧇",
+  "category": "food"
+ },
+ {
+  "en": "spaghetti",
+  "ar": "مَعْكَرونَة",
+  "emoji": "🍝",
+  "category": "food"
+ },
+ {
+  "en": "meat",
+  "ar": "لَحْم",
+  "emoji": "🥩",
+  "category": "food"
+ },
+ {
+  "en": "sandwich",
+  "ar": "شَطيرَة",
+  "emoji": "🥪",
+  "category": "food"
+ },
+ {
+  "en": "salad",
+  "ar": "سَلَطَة",
+  "emoji": "🥗",
+  "category": "food"
+ },
+ {
+  "en": "soup",
+  "ar": "حَساء",
+  "emoji": "🍲",
+  "category": "food"
+ },
+ {
+  "en": "pizza",
+  "ar": "بيتزا",
+  "emoji": "🍕",
+  "category": "food"
+ },
+ {
+  "en": "popcorn",
+  "ar": "فُشار",
+  "emoji": "🍿",
+  "category": "food"
+ },
+ {
+  "en": "cookie",
+  "ar": "بَسْكويتَة",
+  "emoji": "🍪",
+  "category": "food"
+ },
+ {
+  "en": "chocolate",
+  "ar": "شوكولاتَة",
+  "emoji": "🍫",
+  "category": "food"
+ },
+ {
+  "en": "ice cream",
+  "ar": "مُثَلَّجات",
+  "emoji": "🍦",
+  "category": "food"
+ },
+ {
+  "en": "tea",
+  "ar": "شاي",
+  "emoji": "🍵",
+  "category": "food"
+ },
+ {
+  "en": "coffee",
+  "ar": "قَهْوَة",
+  "emoji": "☕",
+  "category": "food"
+ },
+ {
+  "en": "falafel",
+  "ar": "فَلافِل",
+  "emoji": "🧆",
+  "category": "food"
+ },
+ {
+  "en": "buttered bread",
+  "ar": "خُبْزٌ بِالزُّبْدَة",
+  "emoji": "🍞🧈",
+  "category": "food"
+ },
+ {
+  "en": "fruit salad",
+  "ar": "سَلَطَةُ فَواكِه",
+  "emoji": "🍓🍎🍌",
+  "category": "food"
+ },
+ {
+  "en": "apple juice",
+  "ar": "عَصيرُ تُفّاح",
+  "emoji": "🍎🧃",
+  "category": "food"
+ },
+ {
+  "en": "orange juice",
+  "ar": "عَصيرُ بُرْتُقال",
+  "emoji": "🍊🧃",
+  "category": "food"
+ },
+ {
+  "en": "green apple",
+  "ar": "تُفّاحَةٌ خَضْراء",
+  "emoji": "🍏",
+  "category": "food"
+ },
+ {
+  "en": "red apple",
+  "ar": "تُفّاحَةٌ حَمْراء",
+  "emoji": "🍎",
+  "category": "food"
+ },
+ {
+  "en": "fried egg",
+  "ar": "بَيْضَةٌ مَقْلِيَّة",
+  "emoji": "🍳",
+  "category": "food"
+ },
+ {
+  "en": "comet",
+  "ar": "مُذَنَّب",
+  "emoji": "☄️",
+  "category": "nature"
+ },
+ {
+  "en": "tornado",
+  "ar": "إِعْصار",
+  "emoji": "🌪️",
+  "category": "nature"
+ },
+ {
+  "en": "ocean",
+  "ar": "مُحيط",
+  "emoji": "🌊",
+  "category": "nature"
+ },
+ {
+  "en": "fire",
+  "ar": "نار",
+  "emoji": "🔥",
+  "category": "nature"
+ },
+ {
+  "en": "camp",
+  "ar": "مُخَيَّم",
+  "emoji": "🏕️",
+  "category": "nature"
+ },
+ {
+  "en": "forest",
+  "ar": "غابَة",
+  "emoji": "🌲",
+  "category": "nature"
+ },
+ {
+  "en": "lotus",
+  "ar": "لوتَس",
+  "emoji": "🪷",
+  "category": "nature"
+ },
+ {
+  "en": "clover",
+  "ar": "بَرْسيم",
+  "emoji": "🍀",
+  "category": "nature"
+ },
+ {
+  "en": "bamboo",
+  "ar": "خَيْزُران",
+  "emoji": "🎋",
+  "category": "nature"
+ },
+ {
+  "en": "herb",
+  "ar": "عُشْبَة",
+  "emoji": "🌿",
+  "category": "nature"
+ },
+ {
+  "en": "leaf pile",
+  "ar": "كَوْمَةُ أَوْراق",
+  "emoji": "🍂",
+  "category": "nature"
+ },
+ {
+  "en": "footprints",
+  "ar": "آثارُ أَقْدام",
+  "emoji": "👣",
+  "category": "nature"
+ },
+ {
+  "en": "sunrise",
+  "ar": "شُروق",
+  "emoji": "🌅",
+  "category": "nature"
+ },
+ {
+  "en": "sunset",
+  "ar": "غُروب",
+  "emoji": "🌇",
+  "category": "nature"
+ },
+ {
+  "en": "night",
+  "ar": "لَيْل",
+  "emoji": "🌃",
+  "category": "nature"
+ },
+ {
+  "en": "full moon",
+  "ar": "بَدْر",
+  "emoji": "🌕",
+  "category": "nature"
+ },
+ {
+  "en": "crescent",
+  "ar": "هِلال",
+  "emoji": "🌙",
+  "category": "nature"
+ },
+ {
+  "en": "galaxy",
+  "ar": "مَجَرَّة",
+  "emoji": "🌌",
+  "category": "nature"
+ },
+ {
+  "en": "pink flower",
+  "ar": "زَهْرَةٌ وَرْدِيَّة",
+  "emoji": "🌸",
+  "category": "nature"
+ },
+ {
+  "en": "yellow flower",
+  "ar": "زَهْرَةٌ صَفْراء",
+  "emoji": "🌻",
+  "category": "nature"
+ },
+ {
+  "en": "red flower",
+  "ar": "زَهْرَةٌ حَمْراء",
+  "emoji": "🌹",
+  "category": "nature"
+ },
+ {
+  "en": "snowman",
+  "ar": "رَجُلُ ثَلْج",
+  "emoji": "☃️",
+  "category": "nature"
+ },
+ {
+  "en": "waterfall",
+  "ar": "شَلّال",
+  "emoji": "🏞️",
+  "category": "nature"
+ },
+ {
+  "en": "home",
+  "ar": "بَيْت",
+  "emoji": "🏠",
+  "category": "home"
+ },
+ {
+  "en": "sofa",
+  "ar": "أَريكَة",
+  "emoji": "🛋️",
+  "category": "home"
+ },
+ {
+  "en": "lamp",
+  "ar": "مِصْباح",
+  "emoji": "💡",
+  "category": "home"
+ },
+ {
+  "en": "bathtub",
+  "ar": "حَوْضُ الاسْتِحْمام",
+  "emoji": "🛁",
+  "category": "home"
+ },
+ {
+  "en": "shower",
+  "ar": "دُشّ",
+  "emoji": "🚿",
+  "category": "home"
+ },
+ {
+  "en": "sponge",
+  "ar": "إِسْفَنْجَة",
+  "emoji": "🧽",
+  "category": "home"
+ },
+ {
+  "en": "toothbrush",
+  "ar": "فُرْشاةُ أَسْنان",
+  "emoji": "🪥",
+  "category": "home"
+ },
+ {
+  "en": "backpack",
+  "ar": "حَقيبَةُ ظَهْر",
+  "emoji": "🎒",
+  "category": "home"
+ },
+ {
+  "en": "paintbrush",
+  "ar": "فُرْشاةُ رَسْم",
+  "emoji": "🖌️",
+  "category": "home"
+ },
+ {
+  "en": "palette",
+  "ar": "لَوْحَةُ أَلْوان",
+  "emoji": "🎨",
+  "category": "home"
+ },
+ {
+  "en": "paperclip",
+  "ar": "مِشْبَكُ وَرَق",
+  "emoji": "📎",
+  "category": "home"
+ },
+ {
+  "en": "envelope",
+  "ar": "مَظْروف",
+  "emoji": "✉️",
+  "category": "home"
+ },
+ {
+  "en": "calendar",
+  "ar": "تَقْويم",
+  "emoji": "📅",
+  "category": "home"
+ },
+ {
+  "en": "globe",
+  "ar": "كُرَةٌ أَرْضِيَّة",
+  "emoji": "🌐",
+  "category": "home"
+ },
+ {
+  "en": "folder",
+  "ar": "مُجَلَّد",
+  "emoji": "📁",
+  "category": "home"
+ },
+ {
+  "en": "label",
+  "ar": "بِطاقَة",
+  "emoji": "🏷️",
+  "category": "home"
+ },
+ {
+  "en": "magnet",
+  "ar": "مِغْناطيس",
+  "emoji": "🧲",
+  "category": "home"
+ },
+ {
+  "en": "yarn",
+  "ar": "صوف",
+  "emoji": "🧶",
+  "category": "home"
+ },
+ {
+  "en": "needle",
+  "ar": "إِبْرَة",
+  "emoji": "🪡",
+  "category": "home"
+ },
+ {
+  "en": "safety pin",
+  "ar": "دَبّوسُ أَمان",
+  "emoji": "🧷",
+  "category": "home"
+ },
+ {
+  "en": "battery",
+  "ar": "بَطّارِيَّة",
+  "emoji": "🔋",
+  "category": "home"
+ },
+ {
+  "en": "flashlight",
+  "ar": "مِصْباحٌ يَدَوِيّ",
+  "emoji": "🔦",
+  "category": "home"
+ },
+ {
+  "en": "candle",
+  "ar": "شَمْعَة",
+  "emoji": "🕯️",
+  "category": "home"
+ },
+ {
+  "en": "radio",
+  "ar": "مِذْياع",
+  "emoji": "📻",
+  "category": "home"
+ },
+ {
+  "en": "phone",
+  "ar": "هاتِف",
+  "emoji": "☎️",
+  "category": "home"
+ },
+ {
+  "en": "computer",
+  "ar": "حاسوب",
+  "emoji": "💻",
+  "category": "home"
+ },
+ {
+  "en": "keyboard",
+  "ar": "لَوْحَةُ مَفاتيح",
+  "emoji": "⌨️",
+  "category": "home"
+ },
+ {
+  "en": "printer",
+  "ar": "طابِعَة",
+  "emoji": "🖨️",
+  "category": "home"
+ },
+ {
+  "en": "television",
+  "ar": "تِلْفاز",
+  "emoji": "📺",
+  "category": "home"
+ },
+ {
+  "en": "headphones",
+  "ar": "سَمّاعات",
+  "emoji": "🎧",
+  "category": "home"
+ },
+ {
+  "en": "microphone",
+  "ar": "ميكروفون",
+  "emoji": "🎤",
+  "category": "home"
+ },
+ {
+  "en": "glasses",
+  "ar": "نَظّارَة",
+  "emoji": "👓",
+  "category": "home"
+ },
+ {
+  "en": "knife",
+  "ar": "سِكّين",
+  "emoji": "🔪",
+  "category": "home"
+ },
+ {
+  "en": "bowl",
+  "ar": "سُلْطانِيَّة",
+  "emoji": "🥣",
+  "category": "home"
+ },
+ {
+  "en": "teapot",
+  "ar": "إِبْريقُ شاي",
+  "emoji": "🫖",
+  "category": "home"
+ },
+ {
+  "en": "ice",
+  "ar": "جَليد",
+  "emoji": "🧊",
+  "category": "home"
+ },
+ {
+  "en": "chopsticks",
+  "ar": "عِيدانُ الطَّعام",
+  "emoji": "🥢",
+  "category": "home"
+ },
+ {
+  "en": "metro",
+  "ar": "مِتْرو",
+  "emoji": "🚇",
+  "category": "travel"
+ },
+ {
+  "en": "scooter",
+  "ar": "سْكوتَر",
+  "emoji": "🛴",
+  "category": "travel"
+ },
+ {
+  "en": "motorcycle",
+  "ar": "دَرّاجَةٌ نارِيَّة",
+  "emoji": "🏍️",
+  "category": "travel"
+ },
+ {
+  "en": "sailboat",
+  "ar": "قارِبٌ شِراعِيّ",
+  "emoji": "⛵",
+  "category": "travel"
+ },
+ {
+  "en": "canoe",
+  "ar": "زَوْرَق",
+  "emoji": "🛶",
+  "category": "travel"
+ },
+ {
+  "en": "ambulance",
+  "ar": "سَيّارَةُ إِسْعاف",
+  "emoji": "🚑",
+  "category": "travel"
+ },
+ {
+  "en": "fire engine",
+  "ar": "سَيّارَةُ إِطْفاء",
+  "emoji": "🚒",
+  "category": "travel"
+ },
+ {
+  "en": "traffic light",
+  "ar": "إِشارَةُ مُرور",
+  "emoji": "🚦",
+  "category": "travel"
+ },
+ {
+  "en": "stop sign",
+  "ar": "عَلامَةُ تَوَقُّف",
+  "emoji": "🛑",
+  "category": "travel"
+ },
+ {
+  "en": "railway",
+  "ar": "سِكَّةٌ حَديدِيَّة",
+  "emoji": "🛤️",
+  "category": "travel"
+ },
+ {
+  "en": "road",
+  "ar": "طَريق",
+  "emoji": "🛣️",
+  "category": "travel"
+ },
+ {
+  "en": "satellite",
+  "ar": "قَمَرٌ صِناعِيّ",
+  "emoji": "🛰️",
+  "category": "travel"
+ },
+ {
+  "en": "parachute",
+  "ar": "مِظَلَّةُ هُبوط",
+  "emoji": "🪂",
+  "category": "travel"
+ },
+ {
+  "en": "sled",
+  "ar": "زَلّاجَة",
+  "emoji": "🛷",
+  "category": "travel"
+ },
+ {
+  "en": "skateboard",
+  "ar": "لَوْحُ تَزَلُّج",
+  "emoji": "🛹",
+  "category": "travel"
+ },
+ {
+  "en": "stadium",
+  "ar": "مَلْعَب",
+  "emoji": "🏟️",
+  "category": "travel"
+ },
+ {
+  "en": "fountain",
+  "ar": "نافورَة",
+  "emoji": "⛲",
+  "category": "travel"
+ },
+ {
+  "en": "factory",
+  "ar": "مَصْنَع",
+  "emoji": "🏭",
+  "category": "travel"
+ },
+ {
+  "en": "shop",
+  "ar": "مَتْجَر",
+  "emoji": "🏪",
+  "category": "travel"
+ },
+ {
+  "en": "hotel",
+  "ar": "فُنْدُق",
+  "emoji": "🏨",
+  "category": "travel"
+ },
+ {
+  "en": "station",
+  "ar": "مَحَطَّة",
+  "emoji": "🚉",
+  "category": "travel"
+ },
+ {
+  "en": "suitcase",
+  "ar": "حَقيبَةُ سَفَر",
+  "emoji": "🧳",
+  "category": "travel"
+ },
+ {
+  "en": "ticket",
+  "ar": "تَذْكِرَة",
+  "emoji": "🎫",
+  "category": "travel"
+ },
+ {
+  "en": "eyes",
+  "ar": "عُيون",
+  "emoji": "👀",
+  "category": "body"
+ },
+ {
+  "en": "thumb",
+  "ar": "إِبْهام",
+  "emoji": "👍",
+  "category": "body"
+ },
+ {
+  "en": "brain",
+  "ar": "دِماغ",
+  "emoji": "🧠",
+  "category": "body"
+ },
+ {
+  "en": "heart",
+  "ar": "قَلْب",
+  "emoji": "🫀",
+  "category": "body"
+ },
+ {
+  "en": "lungs",
+  "ar": "رِئَتان",
+  "emoji": "🫁",
+  "category": "body"
+ },
+ {
+  "en": "bone",
+  "ar": "عَظْمَة",
+  "emoji": "🦴",
+  "category": "body"
+ },
+ {
+  "en": "baby",
+  "ar": "رَضيع",
+  "emoji": "👶",
+  "category": "body"
+ },
+ {
+  "en": "boy",
+  "ar": "صَبِيّ",
+  "emoji": "👦",
+  "category": "body"
+ },
+ {
+  "en": "girl",
+  "ar": "بِنْت",
+  "emoji": "👧",
+  "category": "body"
+ },
+ {
+  "en": "mother",
+  "ar": "أُمّ",
+  "emoji": "👩",
+  "category": "body"
+ },
+ {
+  "en": "father",
+  "ar": "أَب",
+  "emoji": "👨",
+  "category": "body"
+ },
+ {
+  "en": "grandmother",
+  "ar": "جَدَّة",
+  "emoji": "👵",
+  "category": "body"
+ },
+ {
+  "en": "grandfather",
+  "ar": "جَدّ",
+  "emoji": "👴",
+  "category": "body"
+ },
+ {
+  "en": "family",
+  "ar": "عائِلَة",
+  "emoji": "👪",
+  "category": "body"
+ },
+ {
+  "en": "cap",
+  "ar": "قَلَنْسُوَة",
+  "emoji": "🧢",
+  "category": "body"
+ },
+ {
+  "en": "boot",
+  "ar": "جَزْمَة",
+  "emoji": "🥾",
+  "category": "body"
+ },
+ {
+  "en": "sandal",
+  "ar": "صَنْدَل",
+  "emoji": "👡",
+  "category": "body"
+ },
+ {
+  "en": "slipper",
+  "ar": "شِبْشِب",
+  "emoji": "🩴",
+  "category": "body"
+ },
+ {
+  "en": "shorts",
+  "ar": "سِرْوالٌ قَصير",
+  "emoji": "🩳",
+  "category": "body"
+ },
+ {
+  "en": "jeans",
+  "ar": "بِنْطالُ جينز",
+  "emoji": "👖",
+  "category": "body"
+ },
+ {
+  "en": "watch",
+  "ar": "ساعَةُ يَد",
+  "emoji": "⌚",
+  "category": "body"
+ },
+ {
+  "en": "vest",
+  "ar": "صُدْرِيَّة",
+  "emoji": "🦺",
+  "category": "body"
+ },
+ {
+  "en": "yo-yo",
+  "ar": "يويو",
+  "emoji": "🪀",
+  "category": "play"
+ },
+ {
+  "en": "dice",
+  "ar": "حَجَرُ نَرْد",
+  "emoji": "🎲",
+  "category": "play"
+ },
+ {
+  "en": "chess",
+  "ar": "شِطْرَنْج",
+  "emoji": "♟️",
+  "category": "play"
+ },
+ {
+  "en": "carousel",
+  "ar": "دَوّامَة",
+  "emoji": "🎠",
+  "category": "play"
+ },
+ {
+  "en": "ferris wheel",
+  "ar": "عَجَلَةٌ دَوّارَة",
+  "emoji": "🎡",
+  "category": "play"
+ },
+ {
+  "en": "trumpet",
+  "ar": "بوق",
+  "emoji": "🎺",
+  "category": "play"
+ },
+ {
+  "en": "accordion",
+  "ar": "أَكورديون",
+  "emoji": "🪗",
+  "category": "play"
+ },
+ {
+  "en": "maracas",
+  "ar": "خَشْخاشَتان",
+  "emoji": "🪇",
+  "category": "play"
+ },
+ {
+  "en": "music",
+  "ar": "موسيقى",
+  "emoji": "🎶",
+  "category": "play"
+ },
+ {
+  "en": "goal",
+  "ar": "مَرْمى",
+  "emoji": "🥅",
+  "category": "play"
+ },
+ {
+  "en": "trophy",
+  "ar": "كَأْس",
+  "emoji": "🏆",
+  "category": "play"
+ },
+ {
+  "en": "medal",
+  "ar": "ميدالِيَّة",
+  "emoji": "🏅",
+  "category": "play"
+ },
+ {
+  "en": "screwdriver",
+  "ar": "مِفَكّ",
+  "emoji": "🪛",
+  "category": "play"
+ },
+ {
+  "en": "toolbox",
+  "ar": "صُنْدوقُ عِدَد",
+  "emoji": "🧰",
+  "category": "play"
+ },
+ {
+  "en": "hook",
+  "ar": "خُطّاف",
+  "emoji": "🪝",
+  "category": "play"
+ },
+ {
+  "en": "nut",
+  "ar": "صامولَة",
+  "emoji": "🔩",
+  "category": "play"
+ },
+ {
+  "en": "axe",
+  "ar": "فَأْس",
+  "emoji": "🪓",
+  "category": "play"
+ },
+ {
+  "en": "saw",
+  "ar": "مِنْشار",
+  "emoji": "🪚",
+  "category": "play"
+ },
+ {
+  "en": "scale",
+  "ar": "ميزان",
+  "emoji": "⚖️",
+  "category": "play"
+ },
+ {
+  "en": "thermometer",
+  "ar": "مِقْياسُ حَرارَة",
+  "emoji": "🌡️",
+  "category": "play"
+ },
+ {
+  "en": "stethoscope",
+  "ar": "سَمّاعَةُ طَبيب",
+  "emoji": "🩺",
+  "category": "play"
+ },
+ {
+  "en": "hourglass",
+  "ar": "ساعَةٌ رَمْلِيَّة",
+  "emoji": "⌛",
+  "category": "play"
+ },
+ {
+  "en": "stopwatch",
+  "ar": "ساعَةُ إيقاف",
+  "emoji": "⏱️",
+  "category": "play"
+ },
+ {
+  "en": "alarm",
+  "ar": "مُنَبِّه",
+  "emoji": "⏰",
+  "category": "play"
+ },
+ {
+  "en": "basketball",
+  "ar": "كُرَةُ السَّلَّة",
+  "emoji": "🏀",
+  "category": "play"
+ },
+ {
+  "en": "volleyball",
+  "ar": "كُرَةُ الطّائِرَة",
+  "emoji": "🏐",
+  "category": "play"
+ },
+ {
+  "en": "tennis",
+  "ar": "تِنِس",
+  "emoji": "🎾",
+  "category": "play"
+ },
+ {
+  "en": "badminton",
+  "ar": "رِيشَةٌ طائِرَة",
+  "emoji": "🏸",
+  "category": "play"
+ },
+ {
+  "en": "table tennis",
+  "ar": "تِنِسُ الطّاوِلَة",
+  "emoji": "🏓",
+  "category": "play"
+ },
+ {
+  "en": "ice skate",
+  "ar": "حِذاءُ تَزَلُّج",
+  "emoji": "⛸️",
+  "category": "play"
+ },
+ {
+  "en": "circle",
+  "ar": "دائِرَة",
+  "emoji": "🔵",
+  "category": "shape"
+ },
+ {
+  "en": "square",
+  "ar": "مُرَبَّع",
+  "emoji": "🟨",
+  "category": "shape"
+ },
+ {
+  "en": "triangle",
+  "ar": "مُثَلَّث",
+  "emoji": "🔺",
+  "category": "shape"
+ },
+ {
+  "en": "diamond",
+  "ar": "مُعَيَّن",
+  "emoji": "🔷",
+  "category": "shape"
+ },
+ {
+  "en": "red",
+  "ar": "أَحْمَر",
+  "emoji": "🔴",
+  "category": "shape"
+ },
+ {
+  "en": "blue",
+  "ar": "أَزْرَق",
+  "emoji": "🔵",
+  "category": "shape"
+ },
+ {
+  "en": "yellow",
+  "ar": "أَصْفَر",
+  "emoji": "🟡",
+  "category": "shape"
+ },
+ {
+  "en": "green",
+  "ar": "أَخْضَر",
+  "emoji": "🟢",
+  "category": "shape"
+ },
+ {
+  "en": "purple",
+  "ar": "بَنَفْسَجيّ",
+  "emoji": "🟣",
+  "category": "shape"
+ },
+ {
+  "en": "brown",
+  "ar": "بُنِّيّ",
+  "emoji": "🟤",
+  "category": "shape"
+ },
+ {
+  "en": "white",
+  "ar": "أَبْيَض",
+  "emoji": "⚪",
+  "category": "shape"
+ },
+ {
+  "en": "black",
+  "ar": "أَسْوَد",
+  "emoji": "⚫",
+  "category": "shape"
+ },
+ {
+  "en": "zero",
+  "ar": "صِفْر",
+  "emoji": "0",
+  "category": "numbers"
+ },
+ {
+  "en": "one",
+  "ar": "واحِد",
+  "emoji": "1",
+  "category": "numbers"
+ },
+ {
+  "en": "two",
+  "ar": "اثْنان",
+  "emoji": "2",
+  "category": "numbers"
+ },
+ {
+  "en": "three",
+  "ar": "ثَلاثَة",
+  "emoji": "3",
+  "category": "numbers"
+ },
+ {
+  "en": "four",
+  "ar": "أَرْبَعَة",
+  "emoji": "4",
+  "category": "numbers"
+ },
+ {
+  "en": "five",
+  "ar": "خَمْسَة",
+  "emoji": "5",
+  "category": "numbers"
+ },
+ {
+  "en": "six",
+  "ar": "سِتَّة",
+  "emoji": "6",
+  "category": "numbers"
+ },
+ {
+  "en": "seven",
+  "ar": "سَبْعَة",
+  "emoji": "7",
+  "category": "numbers"
+ },
+ {
+  "en": "eight",
+  "ar": "ثَمانِيَة",
+  "emoji": "8",
+  "category": "numbers"
+ },
+ {
+  "en": "nine",
+  "ar": "تِسْعَة",
+  "emoji": "9",
+  "category": "numbers"
+ },
+ {
+  "en": "ten",
+  "ar": "عَشَرَة",
+  "emoji": "10",
+  "category": "numbers"
+ },
+ {
+  "en": "eleven",
+  "ar": "أَحَدَ عَشَرَ",
+  "emoji": "11",
+  "category": "numbers"
+ },
+ {
+  "en": "twelve",
+  "ar": "اثْنا عَشَرَ",
+  "emoji": "12",
+  "category": "numbers"
+ },
+ {
+  "en": "thirteen",
+  "ar": "ثَلاثَةَ عَشَرَ",
+  "emoji": "13",
+  "category": "numbers"
+ },
+ {
+  "en": "fourteen",
+  "ar": "أَرْبَعَةَ عَشَرَ",
+  "emoji": "14",
+  "category": "numbers"
+ },
+ {
+  "en": "fifteen",
+  "ar": "خَمْسَةَ عَشَرَ",
+  "emoji": "15",
+  "category": "numbers"
+ },
+ {
+  "en": "sixteen",
+  "ar": "سِتَّةَ عَشَرَ",
+  "emoji": "16",
+  "category": "numbers"
+ },
+ {
+  "en": "seventeen",
+  "ar": "سَبْعَةَ عَشَرَ",
+  "emoji": "17",
+  "category": "numbers"
+ },
+ {
+  "en": "eighteen",
+  "ar": "ثَمانِيَةَ عَشَرَ",
+  "emoji": "18",
+  "category": "numbers"
+ },
+ {
+  "en": "nineteen",
+  "ar": "تِسْعَةَ عَشَرَ",
+  "emoji": "19",
+  "category": "numbers"
+ },
+ {
+  "en": "twenty",
+  "ar": "عِشْرون",
+  "emoji": "20",
+  "category": "numbers"
+ },
+ {
+  "en": "twenty-one",
+  "ar": "واحِد وَعِشْرون",
+  "emoji": "21",
+  "category": "numbers"
+ },
+ {
+  "en": "twenty-two",
+  "ar": "اثْنان وَعِشْرون",
+  "emoji": "22",
+  "category": "numbers"
+ },
+ {
+  "en": "twenty-three",
+  "ar": "ثَلاثَة وَعِشْرون",
+  "emoji": "23",
+  "category": "numbers"
+ },
+ {
+  "en": "twenty-four",
+  "ar": "أَرْبَعَة وَعِشْرون",
+  "emoji": "24",
+  "category": "numbers"
+ },
+ {
+  "en": "twenty-five",
+  "ar": "خَمْسَة وَعِشْرون",
+  "emoji": "25",
+  "category": "numbers"
+ },
+ {
+  "en": "twenty-six",
+  "ar": "سِتَّة وَعِشْرون",
+  "emoji": "26",
+  "category": "numbers"
+ },
+ {
+  "en": "twenty-seven",
+  "ar": "سَبْعَة وَعِشْرون",
+  "emoji": "27",
+  "category": "numbers"
+ },
+ {
+  "en": "twenty-eight",
+  "ar": "ثَمانِيَة وَعِشْرون",
+  "emoji": "28",
+  "category": "numbers"
+ },
+ {
+  "en": "twenty-nine",
+  "ar": "تِسْعَة وَعِشْرون",
+  "emoji": "29",
+  "category": "numbers"
+ },
+ {
+  "en": "thirty",
+  "ar": "ثَلاثون",
+  "emoji": "30",
+  "category": "numbers"
+ },
+ {
+  "en": "thirty-one",
+  "ar": "واحِد وَثَلاثون",
+  "emoji": "31",
+  "category": "numbers"
+ },
+ {
+  "en": "thirty-two",
+  "ar": "اثْنان وَثَلاثون",
+  "emoji": "32",
+  "category": "numbers"
+ },
+ {
+  "en": "thirty-three",
+  "ar": "ثَلاثَة وَثَلاثون",
+  "emoji": "33",
+  "category": "numbers"
+ },
+ {
+  "en": "thirty-four",
+  "ar": "أَرْبَعَة وَثَلاثون",
+  "emoji": "34",
+  "category": "numbers"
+ },
+ {
+  "en": "thirty-five",
+  "ar": "خَمْسَة وَثَلاثون",
+  "emoji": "35",
+  "category": "numbers"
+ },
+ {
+  "en": "thirty-six",
+  "ar": "سِتَّة وَثَلاثون",
+  "emoji": "36",
+  "category": "numbers"
+ },
+ {
+  "en": "thirty-seven",
+  "ar": "سَبْعَة وَثَلاثون",
+  "emoji": "37",
+  "category": "numbers"
+ },
+ {
+  "en": "thirty-eight",
+  "ar": "ثَمانِيَة وَثَلاثون",
+  "emoji": "38",
+  "category": "numbers"
+ },
+ {
+  "en": "thirty-nine",
+  "ar": "تِسْعَة وَثَلاثون",
+  "emoji": "39",
+  "category": "numbers"
+ },
+ {
+  "en": "forty",
+  "ar": "أَرْبَعون",
+  "emoji": "40",
+  "category": "numbers"
+ },
+ {
+  "en": "forty-one",
+  "ar": "واحِد وَأَرْبَعون",
+  "emoji": "41",
+  "category": "numbers"
+ },
+ {
+  "en": "forty-two",
+  "ar": "اثْنان وَأَرْبَعون",
+  "emoji": "42",
+  "category": "numbers"
+ },
+ {
+  "en": "forty-three",
+  "ar": "ثَلاثَة وَأَرْبَعون",
+  "emoji": "43",
+  "category": "numbers"
+ },
+ {
+  "en": "forty-four",
+  "ar": "أَرْبَعَة وَأَرْبَعون",
+  "emoji": "44",
+  "category": "numbers"
+ },
+ {
+  "en": "forty-five",
+  "ar": "خَمْسَة وَأَرْبَعون",
+  "emoji": "45",
+  "category": "numbers"
+ },
+ {
+  "en": "forty-six",
+  "ar": "سِتَّة وَأَرْبَعون",
+  "emoji": "46",
+  "category": "numbers"
+ },
+ {
+  "en": "forty-seven",
+  "ar": "سَبْعَة وَأَرْبَعون",
+  "emoji": "47",
+  "category": "numbers"
+ },
+ {
+  "en": "forty-eight",
+  "ar": "ثَمانِيَة وَأَرْبَعون",
+  "emoji": "48",
+  "category": "numbers"
+ },
+ {
+  "en": "forty-nine",
+  "ar": "تِسْعَة وَأَرْبَعون",
+  "emoji": "49",
+  "category": "numbers"
+ },
+ {
+  "en": "fifty",
+  "ar": "خَمْسون",
+  "emoji": "50",
+  "category": "numbers"
+ },
+ {
+  "en": "sand",
+  "ar": "رَمْل",
+  "emoji": "🏖️",
+  "category": "nature"
+ },
+ {
+  "en": "pebble",
+  "ar": "حَصاة",
+  "emoji": "🪨",
+  "category": "nature"
+ },
+ {
+  "en": "snowflake",
+  "ar": "نَدْفَةُ ثَلْج",
+  "emoji": "❄️",
+  "category": "nature"
+ },
+ {
+  "en": "rain cloud",
+  "ar": "سَحابَةٌ مُمْطِرَة",
+  "emoji": "🌧️",
+  "category": "nature"
+ }
+]

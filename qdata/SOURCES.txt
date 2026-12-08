@@ -1,0 +1,1 @@
+Uthmani text from The Noble Quran Encyclopedia https://quranenc.com/ via quran-json 3.1.2 by Risan Bagja Pradana https://github.com/risan/quran-json. Chapters 78–114 extracted verbatim; CC BY-SA 4.0, see QuranJSON-LICENSE.txt. Audio links to EveryAyah; no recordings hosted. Font Noto Naskh Arabic under SIL OFL; see Noto-LICENSE.txt.

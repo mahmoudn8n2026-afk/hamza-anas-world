@@ -1,0 +1,1018 @@
+{
+  "letters": 28,
+  "vowels": [
+    "fatha",
+    "damma",
+    "kasra"
+  ],
+  "syllables": [
+    {
+      "id": "ا-fatha",
+      "letter": "ا",
+      "vowel": "fatha",
+      "text": "أَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 7871335,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ا-damma",
+      "letter": "ا",
+      "vowel": "damma",
+      "text": "أُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 7882567,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ا-kasra",
+      "letter": "ا",
+      "vowel": "kasra",
+      "text": "إِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 7893799,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ب-fatha",
+      "letter": "ب",
+      "vowel": "fatha",
+      "text": "بَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 7905031,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ب-damma",
+      "letter": "ب",
+      "vowel": "damma",
+      "text": "بُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 7949959,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ب-kasra",
+      "letter": "ب",
+      "vowel": "kasra",
+      "text": "بِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 7916263,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ت-fatha",
+      "letter": "ت",
+      "vowel": "fatha",
+      "text": "تَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 7938727,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ت-damma",
+      "letter": "ت",
+      "vowel": "damma",
+      "text": "تُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 7927495,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ت-kasra",
+      "letter": "ت",
+      "vowel": "kasra",
+      "text": "تِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 7983655,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ث-fatha",
+      "letter": "ث",
+      "vowel": "fatha",
+      "text": "ثَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8006119,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ث-damma",
+      "letter": "ث",
+      "vowel": "damma",
+      "text": "ثُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 7961191,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ث-kasra",
+      "letter": "ث",
+      "vowel": "kasra",
+      "text": "ثِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 7972423,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ج-fatha",
+      "letter": "ج",
+      "vowel": "fatha",
+      "text": "جَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 7994887,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ج-damma",
+      "letter": "ج",
+      "vowel": "damma",
+      "text": "جُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8028583,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ج-kasra",
+      "letter": "ج",
+      "vowel": "kasra",
+      "text": "جِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8039815,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ح-fatha",
+      "letter": "ح",
+      "vowel": "fatha",
+      "text": "حَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8017351,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ح-damma",
+      "letter": "ح",
+      "vowel": "damma",
+      "text": "حُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8051047,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ح-kasra",
+      "letter": "ح",
+      "vowel": "kasra",
+      "text": "حِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8073511,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "خ-fatha",
+      "letter": "خ",
+      "vowel": "fatha",
+      "text": "خَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8062279,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "خ-damma",
+      "letter": "خ",
+      "vowel": "damma",
+      "text": "خُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8084743,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "خ-kasra",
+      "letter": "خ",
+      "vowel": "kasra",
+      "text": "خِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8129671,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "د-fatha",
+      "letter": "د",
+      "vowel": "fatha",
+      "text": "دَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8095975,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "د-damma",
+      "letter": "د",
+      "vowel": "damma",
+      "text": "دُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8107207,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "د-kasra",
+      "letter": "د",
+      "vowel": "kasra",
+      "text": "دِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8118439,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ذ-fatha",
+      "letter": "ذ",
+      "vowel": "fatha",
+      "text": "ذَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8140903,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ذ-damma",
+      "letter": "ذ",
+      "vowel": "damma",
+      "text": "ذُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8163367,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ذ-kasra",
+      "letter": "ذ",
+      "vowel": "kasra",
+      "text": "ذِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8152135,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ر-fatha",
+      "letter": "ر",
+      "vowel": "fatha",
+      "text": "رَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8174599,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ر-damma",
+      "letter": "ر",
+      "vowel": "damma",
+      "text": "رُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8208295,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ر-kasra",
+      "letter": "ر",
+      "vowel": "kasra",
+      "text": "رِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8185831,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ز-fatha",
+      "letter": "ز",
+      "vowel": "fatha",
+      "text": "زَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8197063,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ز-damma",
+      "letter": "ز",
+      "vowel": "damma",
+      "text": "زُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8219527,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ز-kasra",
+      "letter": "ز",
+      "vowel": "kasra",
+      "text": "زِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8230759,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "س-fatha",
+      "letter": "س",
+      "vowel": "fatha",
+      "text": "سَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8241991,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "س-damma",
+      "letter": "س",
+      "vowel": "damma",
+      "text": "سُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8253223,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "س-kasra",
+      "letter": "س",
+      "vowel": "kasra",
+      "text": "سِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8264455,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ش-fatha",
+      "letter": "ش",
+      "vowel": "fatha",
+      "text": "شَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8298151,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ش-damma",
+      "letter": "ش",
+      "vowel": "damma",
+      "text": "شُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8275687,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ش-kasra",
+      "letter": "ش",
+      "vowel": "kasra",
+      "text": "شِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8286919,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ص-fatha",
+      "letter": "ص",
+      "vowel": "fatha",
+      "text": "صَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8309383,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ص-damma",
+      "letter": "ص",
+      "vowel": "damma",
+      "text": "صُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8320615,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ص-kasra",
+      "letter": "ص",
+      "vowel": "kasra",
+      "text": "صِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8343079,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ض-fatha",
+      "letter": "ض",
+      "vowel": "fatha",
+      "text": "ضَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8331847,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ض-damma",
+      "letter": "ض",
+      "vowel": "damma",
+      "text": "ضُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8354311,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ض-kasra",
+      "letter": "ض",
+      "vowel": "kasra",
+      "text": "ضِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8365543,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ط-fatha",
+      "letter": "ط",
+      "vowel": "fatha",
+      "text": "طَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8376775,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ط-damma",
+      "letter": "ط",
+      "vowel": "damma",
+      "text": "طُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8399239,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ط-kasra",
+      "letter": "ط",
+      "vowel": "kasra",
+      "text": "طِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8388007,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ظ-fatha",
+      "letter": "ظ",
+      "vowel": "fatha",
+      "text": "ظَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8410471,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ظ-damma",
+      "letter": "ظ",
+      "vowel": "damma",
+      "text": "ظُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8432935,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ظ-kasra",
+      "letter": "ظ",
+      "vowel": "kasra",
+      "text": "ظِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8421703,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ع-fatha",
+      "letter": "ع",
+      "vowel": "fatha",
+      "text": "عَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8455399,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ع-damma",
+      "letter": "ع",
+      "vowel": "damma",
+      "text": "عُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8477863,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ع-kasra",
+      "letter": "ع",
+      "vowel": "kasra",
+      "text": "عِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8444167,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "غ-fatha",
+      "letter": "غ",
+      "vowel": "fatha",
+      "text": "غَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8466631,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "غ-damma",
+      "letter": "غ",
+      "vowel": "damma",
+      "text": "غُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8489095,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "غ-kasra",
+      "letter": "غ",
+      "vowel": "kasra",
+      "text": "غِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8511559,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ف-fatha",
+      "letter": "ف",
+      "vowel": "fatha",
+      "text": "فَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8500327,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ف-damma",
+      "letter": "ف",
+      "vowel": "damma",
+      "text": "فُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8522791,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ف-kasra",
+      "letter": "ف",
+      "vowel": "kasra",
+      "text": "فِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8567719,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ق-fatha",
+      "letter": "ق",
+      "vowel": "fatha",
+      "text": "قَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8556487,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ق-damma",
+      "letter": "ق",
+      "vowel": "damma",
+      "text": "قُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8534023,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ق-kasra",
+      "letter": "ق",
+      "vowel": "kasra",
+      "text": "قِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8545255,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ك-fatha",
+      "letter": "ك",
+      "vowel": "fatha",
+      "text": "كَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8578951,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ك-damma",
+      "letter": "ك",
+      "vowel": "damma",
+      "text": "كُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8601415,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ك-kasra",
+      "letter": "ك",
+      "vowel": "kasra",
+      "text": "كِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8590183,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ل-fatha",
+      "letter": "ل",
+      "vowel": "fatha",
+      "text": "لَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8612647,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ل-damma",
+      "letter": "ل",
+      "vowel": "damma",
+      "text": "لُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8635111,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ل-kasra",
+      "letter": "ل",
+      "vowel": "kasra",
+      "text": "لِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8623879,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "م-fatha",
+      "letter": "م",
+      "vowel": "fatha",
+      "text": "مَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8646343,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "م-damma",
+      "letter": "م",
+      "vowel": "damma",
+      "text": "مُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8657575,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "م-kasra",
+      "letter": "م",
+      "vowel": "kasra",
+      "text": "مِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8668807,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ن-fatha",
+      "letter": "ن",
+      "vowel": "fatha",
+      "text": "نَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8680039,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ن-damma",
+      "letter": "ن",
+      "vowel": "damma",
+      "text": "نُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8691271,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ن-kasra",
+      "letter": "ن",
+      "vowel": "kasra",
+      "text": "نِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8702503,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ه-fatha",
+      "letter": "ه",
+      "vowel": "fatha",
+      "text": "هَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8736199,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ه-damma",
+      "letter": "ه",
+      "vowel": "damma",
+      "text": "هُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8713735,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ه-kasra",
+      "letter": "ه",
+      "vowel": "kasra",
+      "text": "هِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8747431,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "و-fatha",
+      "letter": "و",
+      "vowel": "fatha",
+      "text": "وَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8724967,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "و-damma",
+      "letter": "و",
+      "vowel": "damma",
+      "text": "وُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8758663,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "و-kasra",
+      "letter": "و",
+      "vowel": "kasra",
+      "text": "وِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8769895,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ي-fatha",
+      "letter": "ي",
+      "vowel": "fatha",
+      "text": "يَ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8781127,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ي-damma",
+      "letter": "ي",
+      "vowel": "damma",
+      "text": "يُ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8792359,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    },
+    {
+      "id": "ي-kasra",
+      "letter": "ي",
+      "vowel": "kasra",
+      "text": "يِ",
+      "audio": {
+        "file": "../voice/arabic.pack",
+        "offset": 8803591,
+        "length": 11232
+      },
+      "review": "Needs fix"
+    }
+  ]
+}
